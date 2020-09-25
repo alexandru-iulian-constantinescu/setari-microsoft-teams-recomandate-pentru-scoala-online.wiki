@@ -1,5 +1,6 @@
 __TOC__
 =Modalitati de deturnare=
+*inregistrare intalnire de catre elev cu rol de prezentator ( contravine ordinului plus GDPR)
 =Cauza=
 =Posibilitati de setare=
 ==De ce nu este posibila alta varianta==
