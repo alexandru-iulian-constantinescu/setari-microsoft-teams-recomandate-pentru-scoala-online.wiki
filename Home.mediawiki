@@ -1,0 +1,10 @@
+=Securitate=
+==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
+==Schimbarea parolelor==
+*Ordin
+=Ghid bune practici=
+==[[Moderarea cananelor teams]]==
+**Flux teme doar in teams, nu via WhatsApp
+==Postarea temelor, managementul fisierelor==
+Welcome to the setari-microsoft-teams-recomandate-pentru-scoala-online wiki!
+[[setari securitate]]

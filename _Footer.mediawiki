@@ -1,0 +1,7 @@
+*Disclaimer - Setarile recomandate in acest ghid online:
+**se adreseaza administratorilor IT din unitatile de invatamant, care implementeaza Microsoft Teams, precum si profesorilor.
+**abordeaza anumite aspecte mai avansate, neintuitive, pe care nu le-am regasit compilate in niciun ghid online, ci le-am descoperit "the hard way", butonand platforma.
+**nu reprezinta un ghid exhaustiv, fiind redundant sa reiterez pasii elementari recomandati de Microsoft (vezi [[Resurse Microsoft Teams pentru educatie]]).
+**au caracter de recomandare, neoficial, nu trebuie absolutizate. Totusi, prin analiza in profunzime a platformei, sunt convins ca sunt cele mai practici.
+*'''Despre autor''' - Alexandru-Iulian Constantinescu ( [https://www.iulian.eu] ), doar un parinte preocupat :-)
+**Feedback la ''iulian at constantinescu dot eu''  
