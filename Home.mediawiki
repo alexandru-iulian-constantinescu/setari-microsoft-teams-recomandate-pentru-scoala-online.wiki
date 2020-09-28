@@ -3,6 +3,8 @@
 ==Schimbarea parolelor==
 *Ordin Minister
 =Ghid bune practici=
+==Editarea comentariilor==
+*Nici pe caiete offline nu se permite ruperea foilor, trebuie sa avem o integritate a datelor, sa se vada ce a lucrat elevul.
 ==[[Moderarea cananelor teams]]==
 **Flux teme doar in teams, nu via WhatsApp
 ==Postarea temelor, managementul fisierelor==
