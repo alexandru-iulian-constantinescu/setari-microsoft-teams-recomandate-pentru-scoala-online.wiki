@@ -2,7 +2,7 @@
 ==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
 ==Schimbarea parolelor==
 *Ordin Minister
-*Pentru administratori, https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-admin-mfa
+*Pentru administratori, sunt implementate https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults si este necesar sa activeze multi-factor authentication (MFA)
 **poate este prea complicat si pentru utilizatori https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa
 =Ghid bune practici=
 ==Editarea comentariilor==
