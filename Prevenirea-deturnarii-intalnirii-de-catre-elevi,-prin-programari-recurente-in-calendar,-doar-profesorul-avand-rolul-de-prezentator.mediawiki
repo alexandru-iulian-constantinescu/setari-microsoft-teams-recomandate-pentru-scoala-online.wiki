@@ -1,6 +1,6 @@
 __TOC__
 =Modalitati de deturnare=
-[[image:my image]]
+*Dupa creare intalnire in calendar, aceasta apare in status "pending", rotindu-se icon-ul specific de waiting. Trebui facut click pe orice alt meniu si apoi revenit in calendar 
 *inregistrare intalnire de catre elev cu rol de prezentator ( contravine ordinului plus GDPR)
 =Cauza=
 =Posibilitati de setare=
