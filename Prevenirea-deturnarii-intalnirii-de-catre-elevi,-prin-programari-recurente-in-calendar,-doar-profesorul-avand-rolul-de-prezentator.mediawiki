@@ -1,7 +1,7 @@
 __TOC__
 =Modalitati de deturnare=
 *Dupa creare intalnire in calendar, aceasta apare in status "pending", rotindu-se icon-ul specific de waiting. Trebui facut click pe orice alt meniu si apoi revenit in calendar 
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/teams%20creare%20intalnire%20recurenta.jpg]]
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams%20creare%20intalnire%20recurenta.jpg]]
 *inregistrare intalnire de catre elev cu rol de prezentator ( contravine ordinului plus GDPR)
 =Cauza=
 =Posibilitati de setare=
