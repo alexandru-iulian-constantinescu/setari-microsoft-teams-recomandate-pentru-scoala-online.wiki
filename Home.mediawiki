@@ -1,3 +1,10 @@
+=bulk todo=
+Recomandare creare copie echipa https://techcommunity.microsoft.com/t5/microsoft-teams/default-settings-for-new-teams/m-p/334818
+
+Setarea magica care rezolva, in mai putin de 1 min, toate problemele. La org wide sa pun only presenzator.
+Dar, este decat inceputul.
+Atentie, daca se pun politicile la default, trebuie creat anterior grupul profesorilor si programate intalnirile ( este posibil sa avem profesori care nu stiu sa porneasca o intalnire, pentru ca uneori elevii o seteaza in numele lor).
+
 =Securitate=
 *Recomandare creare echipe private.
 ==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
