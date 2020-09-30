@@ -5,6 +5,7 @@ Setarea magica care rezolva, in mai putin de 1 min, toate problemele. La org wid
 Dar, este decat inceputul.
 Atentie, daca se pun politicile la default, trebuie creat anterior grupul profesorilor si programate intalnirile ( este posibil sa avem profesori care nu stiu sa porneasca o intalnire, pentru ca uneori elevii o seteaza in numele lor).
 *prevenirea crearii unor noi echipe de catre useri, trebuie licenta suplimentara
+*Dupa aplicarea unoi noi politici de permisiuni, exista un interval variabil pana la momentul in care se aplica efectiv. Pentru fiecare noua politica setata, se recomanda efectuarea a cel putin un test.
 =Securitate=
 *Recomandare creare echipe private.
 ==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
