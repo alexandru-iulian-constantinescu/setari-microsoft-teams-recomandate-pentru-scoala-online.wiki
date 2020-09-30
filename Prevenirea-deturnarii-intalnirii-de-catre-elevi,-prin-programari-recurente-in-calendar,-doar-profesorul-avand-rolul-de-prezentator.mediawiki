@@ -1,4 +1,5 @@
 __TOC__
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams%20solicitare%20schimbare%20parola%20la%20prima%20logare.jpg]]
 =Modalitati de deturnare=
 *Dupa creare intalnire in calendar, aceasta apare in status "pending", rotindu-se icon-ul specific de waiting. Trebui facut click pe orice alt meniu si apoi revenit in calendar 
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams%20creare%20intalnire%20recurenta.jpg]]
