@@ -16,6 +16,9 @@ Daca posteaza rezultatele testelor pe canalul de matematica din Teams, nu este 
 *Ordin Minister
 *Pentru toti utilizatorii, sunt implementate implicit https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults si este necesar sa activeze multi-factor authentication (MFA)
 **Desi ar fi un nivel bun de securitate, poate este util sa de dezactiveze pentru utilizatorii normali ( profesori/elevi) https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults#disabling-security-defaults. Dupa ce utilizatorii se familiarizeaza cu platforma, este recomandabil, pentru ca cresterea nivelului de securitate este semnificativa ''Based on our studies, your account is more than 99.9% less likely to be compromised if you use MFA.''
+==pachete politici==
+*la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
+*decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 =Ghid bune practici=
 ==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorului]]==
 ==Editarea comentariilor==
