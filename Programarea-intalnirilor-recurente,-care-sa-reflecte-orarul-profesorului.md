@@ -1,1 +1,0 @@
-*Recomandare denumire Matematica + numele clasei ( exemplu Matematic 5B), pentru ca, in modul de vizualizare calendar, Microsoft nu afiseaza echipa+ canalul ( adica clasa) pe care are loc intalnirea
