@@ -10,6 +10,7 @@ Atentie, daca se pun politicile la default, trebuie creat anterior grupul profes
 *Permitem mesaje private, sa poata transmita rezultatele testelor
 
 Daca posteaza rezultatele testelor pe canalul de matematica din Teams, nu este ok, pentru ca isi vad rezultatele unii altora. Cea mai optimizata solutie este sa va transmita prin teams prin MESAJ PRIVAT ( din meniul Chat). Astfel, le aveti si dvs. centralizate in platforma ( adrese de mail pot gresi, pe WhatsApp va deranjeaza ca nu este activ pe tableta si trebuie sa le transferati de pe telefon).
+*In aceasta perioada, latente foarte mari, a durat 2 zile pana cand un nou utilizator a putut fi adaugat in echipe, din momentul in care i-am atribuit licenta Microsoft 365 Business Basic
 =Securitate=
 *Recomandare creare echipe private.
 ==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
