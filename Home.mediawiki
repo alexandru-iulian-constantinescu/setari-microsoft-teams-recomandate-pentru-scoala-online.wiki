@@ -1,4 +1,5 @@
 =bulk todo=
+*Recomandare profesori sa transmita temele pe canalul de Teams, nu sa creeze diverse grupuri de WhatsApp
 Recomandare creare copie echipa https://techcommunity.microsoft.com/t5/microsoft-teams/default-settings-for-new-teams/m-p/334818
 
 Setarea magica care rezolva, in mai putin de 1 min, toate problemele. La org wide sa pun only presenzator.
