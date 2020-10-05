@@ -20,5 +20,5 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
 *Daca s-a creat evenimentul recurent in Aplicatia Microsoft Teams Windows ( desktop/laptop), optiunile privind editarea evenimentului se deschid separat intr-un browser web ( in care trebuie sa fiti deja logat).
 =Efectele normalizarii intalnirii avand profesorul, ca unic prezentator=
-*Efecte logice 
+*In mod logic, se elimina efectele negative enumerate in  [[Prevenirea-deturnarii-intalnirii-de-catre-elevi,-prin-programari-recurente-in-calendar,-doar-profesorul-avand-rolul-de-prezentator#Prezentarea_problemei|prezentarea problemei]]
 *se previne inregistrarea intalnirii de catre elevul cu rol de prezentator ( contravine ordinului plus GDPR)
