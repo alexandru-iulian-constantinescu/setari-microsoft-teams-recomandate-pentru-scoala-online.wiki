@@ -1,4 +1,6 @@
-__TOC__
+=Variante mitigare=
+*Transformare din prezentatori in partiticipanti, sisifica
+
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-solicitare-schimbare-parola-la-prima-logare.jpg]]
 =Modalitati de deturnare=
 *Dupa creare intalnire in calendar, aceasta apare in status "pending", rotindu-se icon-ul specific de waiting. Trebui facut click pe orice alt meniu si apoi revenit in calendar 
