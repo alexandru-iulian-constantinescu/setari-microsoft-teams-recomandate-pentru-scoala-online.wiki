@@ -1,6 +1,5 @@
 *Disclaimer - Setarile recomandate in acest ghid online:
-**se adreseaza administratorilor IT din unitatile de invatamant, care implementeaza Microsoft Teams, precum si profesorilor.
-***exista o sectiune pentru elevi
+**se adreseaza in speical administratorilor IT din unitatile de invatamant, care implementeaza Microsoft Teams, dar exista sectiuni si pentru elevi si profesori
 **abordeaza anumite aspecte mai avansate, neintuitive, sintetizand informatii atat din documentatia Microsoft, cat si descoperite "the hard way", butonand platforma.
 **nu reprezinta un ghid exhaustiv, fiind redundant sa reiterez pasii elementari recomandati de Microsoft (vezi [[Resurse Microsoft Teams pentru educatie]]).
 **au caracter de recomandare, neoficial, nu trebuie absolutizate. Totusi, prin analiza in profunzime a platformei, sunt convins ca sunt cele mai practici.
