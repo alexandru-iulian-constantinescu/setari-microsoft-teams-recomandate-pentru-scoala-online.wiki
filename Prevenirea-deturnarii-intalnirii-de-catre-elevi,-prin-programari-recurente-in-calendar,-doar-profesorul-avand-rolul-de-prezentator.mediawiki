@@ -1,7 +1,7 @@
 =Prezentarea problemei=
-*Elevii isi opresc unul altuia microfonul (de obicei, chiar in momentul in care profesorul ii desemneaza sa raspunda), sau chiar isi elimina colegul din intalnire.
+*Elevii isi opresc unul altuia microfonul (de obicei, chiar in momentul in care profesorul ii desemneaza sa raspunda) sau chiar isi elimina colegul din intalnire.
 **Se ajunge la un joc de-a soarecele si pisica ''anonima'', care implica clickuri multe ( mute/unmute/mute/unmute...) sau ( kick/rejoin/kick/rejoin...)
-*Daca profesorul utilizeaza o tabla virtuala din Teams, 
+*Daca profesorul utilizeaza o tabla virtuala in Teams, intervin elevi ''anonimi'', care transforma tabla intr-o opera dadaista
 *La adapostul anonimatului, au capatat tot mai mult curaj: au inceput sa compromita si pe profesori, prin oprirea microfonului, prin retrogradarea de la rolul de prezentator la participant ( avand ca efect blocarea prezentarii), mergand pana la eliminarea profesorului din intalnire!
 ==Efecte==
 *La inceput, am crezut ca este vorba de un singur "vinovat". Dar, in sistemul hibrid din scenariul galben, fenomenul persista, chiar dupa rotatia grupelor. Este un experiment social interesant: daca tot nu se poate identifica faptasul, iar sunt dat afara/pus pe mut, de ce sa nu fac si eu la fel? In final, de ce nu? Daca noi, adultii nu ne preocupam sa le setam un mediu sigur, ei de ce sa nu speculeze? E distractiv!
