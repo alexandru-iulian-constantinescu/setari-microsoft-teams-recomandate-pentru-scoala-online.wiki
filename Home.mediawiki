@@ -1,7 +1,10 @@
 =[[ToDo]]=
-=Securitate=
-*Recomandare creare echipe private.
-==[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]==
+=Pentru administrator IT=
+==Securitate==
+===[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]===
+===[[Pachete de politici si permisiuni]]===
+=Pentru profesori=
+=Pentru elevi=
 ==permisiuni profesori==
 *Poate nu ar trebui sa fie proprietari de echipe, pot sterge echipa, poate chiar si accidental!, decat admini.
 *Dar profesorii sa aiba drepturi suplimentare de mesaje, de la perms de politici
