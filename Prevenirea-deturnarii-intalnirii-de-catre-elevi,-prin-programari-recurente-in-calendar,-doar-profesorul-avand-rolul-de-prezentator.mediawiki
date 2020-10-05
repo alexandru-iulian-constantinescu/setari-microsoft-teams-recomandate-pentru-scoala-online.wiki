@@ -1,5 +1,8 @@
 =Prezentarea problemei=
 *Among us jocul
+*Adapostul anonimatului 
+==Loguri==
+*La prima vedere, nu am decelat din loguri
 =Variante mitigare=
 *Transformare din prezentatori in partiticipanti, sisifica
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-solicitare-schimbare-parola-la-prima-logare.jpg]]
