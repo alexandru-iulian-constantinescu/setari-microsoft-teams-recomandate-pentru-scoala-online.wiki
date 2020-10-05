@@ -32,7 +32,7 @@ Daca posteaza rezultatele testelor pe canalul de matematica din Teams, nu este 
 ==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
 ==Editarea comentariilor==
 *Nici pe caiete offline nu se permite ruperea foilor, trebuie sa avem o integritate a datelor, sa se vada ce a lucrat elevul.
-==[[Moderarea cananelor teams]]==
+==[[Moderarea canelelor teams]]==
 **Flux teme doar in teams, nu via WhatsApp
 ==Postarea temelor, managementul fisierelor==
 Welcome to the setari-microsoft-teams-recomandate-pentru-scoala-online wiki!
