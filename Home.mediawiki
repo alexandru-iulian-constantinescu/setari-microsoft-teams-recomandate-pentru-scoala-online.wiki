@@ -9,7 +9,7 @@
 ===[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]===
 ===[[Pachete de politici si permisiuni]]===
 =Pentru profesori=
-===[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]===
+==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
 ==[[Managementul temelor si fisierelor]]==
 ==[[Moderarea canalelor]]==
 =Pentru elevi=
