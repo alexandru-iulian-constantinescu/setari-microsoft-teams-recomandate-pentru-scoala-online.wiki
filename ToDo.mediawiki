@@ -13,3 +13,4 @@ Daca posteaza rezultatele testelor pe canalul de matematica din Teams, nu este 
 *ToDo optimizare asistent planificare, daca eu fac echipe diferite pentru fiecare materia la o clasa ( exemplu: Clasa-5B-Matematica, Clasa-5B-Limba romana, si programez pe canale, nu pot sa imi dau seama daca am conflict de orar). Mitigare, pur si simplu se va reflecta orarul offline sau alt design, un singur team pentru o clasa si mai multe canale!
 **Mitigare, superadmin sa isi adauge in program toate orele si atunci are viziunea globala
 **'''Proiectare echipelor mai bine o echipa la nivel de clasa'''  https://support.microsoft.com/en-us/office/best-practices-for-school-leaders-creating-teams-and-channels-in-microsoft-teams-for-education-f3663ad9-a835-4971-9acb-6725a543c003 aici vad ca pe canale mai bine se pun diversele teme ( Geometrie, numere naturale etc)
+*Recomandare creare echipe private.
