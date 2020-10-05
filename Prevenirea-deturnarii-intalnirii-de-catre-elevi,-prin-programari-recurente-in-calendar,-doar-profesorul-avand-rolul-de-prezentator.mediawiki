@@ -9,7 +9,7 @@
 ==Loguri==
 *La prima vedere, nu am decelat din loguri
 =Cauza problemei=
-=Posibilitati de setare=
+=Solutii=
 ==De ce nu este posibila alta varianta==
 =Identificare vinovatului a la Agatha Cristie=
 =Variante mitigare=
@@ -18,5 +18,7 @@
 =Modalitati de deturnare=
 *Dupa creare intalnire in calendar, aceasta apare in status "pending", rotindu-se icon-ul specific de waiting. Trebui facut click pe orice alt meniu si apoi revenit in calendar 
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
-*inregistrare intalnire de catre elev cu rol de prezentator ( contravine ordinului plus GDPR)
 *Daca s-a creat evenimentul recurent in Aplicatia Microsoft Teams Windows ( desktop/laptop), optiunile privind editarea evenimentului se deschid separat intr-un browser web ( in care trebuie sa fiti deja logat).
+=Efectele normalizarii intalnirii avand profesorul, ca unic prezentator=
+*Efecte logice 
+*se previne inregistrarea intalnirii de catre elevul cu rol de prezentator ( contravine ordinului plus GDPR)
