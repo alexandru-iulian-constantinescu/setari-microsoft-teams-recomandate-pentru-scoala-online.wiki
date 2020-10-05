@@ -6,12 +6,7 @@
 ===[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]===
 ===[[Pachete de politici si permisiuni]]===
 =Pentru profesori=
-=Pentru elevi=
-==pachete politici==
-*la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
-*decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
-**Oricum am flexibilitatea de a modifica pachetul de politici
-=Ghid de bune practici=
+=Pentru elevi==Ghid de bune practici=
 ==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
 ==Editarea comentariilor==
 *Nici pe caiete offline nu se permite ruperea foilor, trebuie sa avem o integritate a datelor, sa se vada ce a lucrat elevul.
