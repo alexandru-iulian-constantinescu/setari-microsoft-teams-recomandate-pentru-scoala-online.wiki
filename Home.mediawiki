@@ -29,7 +29,7 @@ Daca posteaza rezultatele testelor pe canalul de matematica din Teams, nu este 
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
 =Ghid de bune practici=
-==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorului]]==
+==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
 ==Editarea comentariilor==
 *Nici pe caiete offline nu se permite ruperea foilor, trebuie sa avem o integritate a datelor, sa se vada ce a lucrat elevul.
 ==[[Moderarea cananelor teams]]==
