@@ -12,6 +12,7 @@
 ==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 =Solutii=
+*Nota : Aceasta setare se face DOAR de catre organizatorul conferintei ( dna invatatoare), nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
 ==De ce nu este posibila alta varianta==
 =Identificare vinovatului a la Agatha Cristie=
 =Variante mitigare=
