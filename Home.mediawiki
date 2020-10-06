@@ -13,10 +13,12 @@
 ====[[Permisiuni profesori]]====
 ====[[Permisiuni elevi]]====
 =Pentru profesori=
+==[[Recomandari profesori]]==
 ==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
 ==[[Managementul temelor si fisierelor]]==
 ==[[Moderarea canalelor]]==
 =Pentru elevi=
+==[[Recomandari elevi]]==
 *Nu in ultimul rand, elevii stiu deja sa isi fac ecranul full.
 
 
