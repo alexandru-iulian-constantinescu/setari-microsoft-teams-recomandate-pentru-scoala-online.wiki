@@ -7,7 +7,7 @@
 *La inceput, am crezut ca este vorba de un singur "vinovat". Dar, in sistemul hibrid din scenariul galben, fenomenul persista, chiar dupa rotatia grupelor. Este un experiment social interesant: daca tot nu se poate identifica faptasul, iar eu sunt dat afara/pus pe mut, de ce sa nu fac si eu la fel? In final, de ce nu? Daca noi, adultii nu ne preocupam sa le setam un mediu sigur, ei de ce sa nu speculeze? E distractiv!
 *Avem o "vanatoare de vrajitoare" in toata regula, cu acuzatii din toate directiile, cu timp pierdut.
 ==[[Loguri#loguri-la-nivel-de-utilizator]]==
-*Din logurile la nivel de utilizator, putem identifica, pentru fiecare intalnire, IP-ul de la care s-a conectat, calitate convorbirii, sistemul de operare utilizator, dar nu exista date privind actiuni de "vandalizare" ( eliminarea din intalnire a colegilor/ oprirea microfonului)
+*Din logurile la nivel de utilizator, putem identifica, pentru fiecare intalnire, IP-ul de la care s-a conectat, calitate convorbirii, sistemul de operare utilizator, dar nu exista date privind actiuni de "vandalizare" ( eliminarea din intalnire a colegilor/ oprirea microfonului). Aceasta lipsa asigura anonimatul elevilor, in privinta acestor actiuni.
 =Cauza problemei=
 ==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
