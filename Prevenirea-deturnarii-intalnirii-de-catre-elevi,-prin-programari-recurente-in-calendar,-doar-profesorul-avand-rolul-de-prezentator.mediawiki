@@ -18,6 +18,10 @@
 **Modificarea rolurilor altor participanți
 **Pornirea sau oprirea înregistrării 
 =Solutii=
+==Varianta ideala la nivel de adminstrator IT al institutiei de invatamant==
+==Varianta suboptimala la nivelul profesorului==
+*Daca nu seteaza administratorul IT, profesorul trebuie sa editeze optiunile de fiecare data. Este consumator de timp. Cadrul didactic este recomnadat sa cunoasca faptul ca exista o varianta mai optimizat, global la nivel de organizatie.
+*Ca sa nu repete operatiunea saptamanal, recomand [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 ==Optiuni privind intalnirea==
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 *Nota : Aceasta setare se face DOAR de catre organizatorul conferintei, nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
