@@ -12,7 +12,10 @@
 ==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 =Solutii=
-*Nota : Aceasta setare se face DOAR de catre organizatorul conferintei ( dna invatatoare), nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
+==Optiuni privind intalnirea==
+*Nota : Aceasta setare se face DOAR de catre organizatorul conferintei, nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
+Citam din https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019
+''Va trebui să trimiteți invitația la întâlnire înainte de a putea atribui roluri. După ce ați făcut acest lucru, accesați Planificarea unui buton întâlnire de Calendar , faceți clic pe întâlnirea pe care tocmai ați creat-o și selectați Opțiuni de întâlnire. Aceasta vă va duce la o pagină web, unde veți vedea câteva opțiuni sub cine poate prezenta'' 
 ==De ce nu este posibila alta varianta==
 =Identificare vinovatului a la Agatha Cristie=
 =Variante mitigare=
