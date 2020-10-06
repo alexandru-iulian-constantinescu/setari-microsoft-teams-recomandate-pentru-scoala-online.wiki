@@ -1,3 +1,5 @@
+=Administrare=
+*Se face la https://admin.teams.microsoft.com/, vezi detalii la '''[[Linkuri-de-administrare]]'''
 =pachete politici=
 *la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
