@@ -9,7 +9,7 @@
 ==Loguri==
 *La prima vedere, nu am decelat din loguri
 =Cauza problemei=
-==In mod implicit, Microsoft Teams la crearea unei intalniri, acord rolul de prezentator tuturor participantilor==
+==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 =Solutii=
 ==De ce nu este posibila alta varianta==
