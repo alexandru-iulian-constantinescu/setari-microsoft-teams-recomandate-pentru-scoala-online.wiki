@@ -1,0 +1,1 @@
+*Probabil, deja elevii stiu deja sa isi treaca ecranul full, foarte util pentru vizibilitate mai buna a prezentarilor
