@@ -11,7 +11,7 @@
 =Cauza problemei=
 ==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-roluri.jpg]]
-*Astfel, elevul ''prezentator'' are permisiunile [https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019 via]
+*Astfel, elevul ''prezentator'' are permisiunile ''exagerate'' [https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019 via]
 **Preluarea controlului asupra prezentării PowerPoint a altei persoane
 **Dezactivarea sunetului pentru alți participanți
 **Eliminarea participanților
