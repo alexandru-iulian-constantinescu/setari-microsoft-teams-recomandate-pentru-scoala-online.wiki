@@ -10,9 +10,16 @@
 *Din logurile la nivel de utilizator, putem identifica, pentru fiecare intalnire, IP-ul de la care s-a conectat, calitate convorbirii, sistemul de operare utilizator, dar nu exista date privind actiuni de "vandalizare" ( eliminarea din intalnire a colegilor/ oprirea microfonului). Aceasta lipsa asigura anonimatul elevilor, in privinta acestor actiuni.
 =Cauza problemei=
 ==In mod implicit, Microsoft Teams la crearea unei intalniri, acorda rolul de prezentator tuturor participantilor==
-*Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-roluri.jpg]]
+*Astfel, elevul ''prezentator'' are permisiunile [https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019 via]
+**Preluarea controlului asupra prezentării PowerPoint a altei persoane
+**Dezactivarea sunetului pentru alți participanți
+**Eliminarea participanților
+**Modificarea rolurilor altor participanți
+**Pornirea sau oprirea înregistrării 
 =Solutii=
 ==Optiuni privind intalnirea==
+*Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 *Nota : Aceasta setare se face DOAR de catre organizatorul conferintei, nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
 Citam din https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019
 ''Va trebui să trimiteți invitația la întâlnire înainte de a putea atribui roluri. După ce ați făcut acest lucru, accesați Planificarea unui buton întâlnire de Calendar , faceți clic pe întâlnirea pe care tocmai ați creat-o și selectați Opțiuni de întâlnire. Aceasta vă va duce la o pagină web, unde veți vedea câteva opțiuni sub cine poate prezenta'' 
