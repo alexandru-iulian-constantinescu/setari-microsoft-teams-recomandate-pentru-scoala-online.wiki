@@ -1,2 +1,6 @@
 =Link-uri=
+*Intuitiv, te-ai fi asteptat ca Microsoft sa ofere meniuri si permisiuni suplimentare ca administrator, chiar in aplicatia Windows desktop Teams sau la link-ul https://teams.microsoft.com/. In schimb, prefera administrarea in domenii diferite, dupa cum urmeaza:
+==https://admin.teams.microsoft.com/==
+==https://admin.microsoft.com/==
+==https://teams.microsoft.com/==
 =[[Loguri]]=
