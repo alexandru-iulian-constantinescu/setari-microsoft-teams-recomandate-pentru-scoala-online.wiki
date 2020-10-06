@@ -27,4 +27,4 @@
 **elevii nu se mai pot elimina reciproc in timpul conferintei ( puteau eluda regulile, nefiind identificabil cel care isi elimina colegul)
 **elevii nu mai pot dezactiva microfonul colegilor/profesorului
 **Daca profesorul doreste sa faca o prezentare pe tabla virtuala, nu mai interfereaza elevii ( anterior se intampla sa deseneze elevii simultan profesorul si iesea un haos total).
-*se previne inregistrarea intalnirii de catre elevul cu rol de prezentator ( contravine [[Ordinul Ministerului Educatiei si Cercetarii nr. 5545/2020]])  
+*se previne inregistrarea intalnirii de catre elevul cu rol de prezentator ( contravine [[Ordinul Ministerului Educatiei si Cercetarii nr. 5545/2020]], art. 4 (5) ''Ca măsură de protecţie a datelor cu caracter personal, prelucrate cu ocazia utilizării aplicaţiilor/platformelor educaţionale informatice, se interzice înregistrarea activităţilor desfăşurate online.'' )  
