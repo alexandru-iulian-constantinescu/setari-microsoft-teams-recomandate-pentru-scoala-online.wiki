@@ -1,0 +1,340 @@
+https://www.edu.ro/sites/default/files/_fi%C8%99iere/Legislatie/2020/OMEC%205545.pdf
+
+ ORDIN Nr. 5545/2020 din 10 septembrie 2020
+pentru aprobarea Metodologiei-cadru privind desfăşurarea activităţilor didactice prin intermediul tehnologiei şi al
+internetului, precum şi pentru prelucrarea datelor cu caracter personal
+EMITENT: MINISTERUL EDUCAŢIEI ŞI CERCETĂRII
+PUBLICAT ÎN: MONITORUL OFICIAL NR. 837 din 11 septembrie 2020
+ Având în vedere:
+ - prevederile art. 94 alin. (2) lit. s) din Legea educaţiei naţionale nr. 1/2011, cu modificările şi completările ulterioare;
+ - prevederile art. 39 din Legea nr. 55/2020 privind unele măsuri pentru prevenirea şi combaterea efectelor pandemiei de
+COVID-19, cu modificările ulterioare;
+ - prevederile art. 4 din Ordonanţa de urgenţă a Guvernului nr. 141/2020 privind instituirea unor măsuri pentru buna
+funcţionare a sistemului de învăţământ şi pentru modificarea şi completarea Legii educaţiei naţionale nr. 1/2011;
+ - prevederile Ordinului ministrului educaţiei şi cercetării şi al ministrului sănătăţii nr. 5.487/1.494/2020 privind aprobarea
+măsurilor de organizare a activităţii în cadrul unităţilor/instituţiilor de învăţământ în condiţii de siguranţă epidemiologică
+pentru prevenirea îmbolnăvirilor cu virusul SARS-CoV-2,
+ în temeiul prevederilor art. 6 lit. d) şi art. 15 alin. (3) din Hotărârea Guvernului nr. 24/2020 privind organizarea şi
+funcţionarea Ministerului Educaţiei şi Cercetării,
+ ministrul educaţiei şi cercetării emite prezentul ordin.
+ ART. 1
+ Se aprobă Metodologia-cadru privind desfăşurarea activităţilor didactice prin intermediul tehnologiei şi al internetului,
+precum şi pentru prelucrarea datelor cu caracter personal, prevăzută în anexa care face parte integrantă din prezentul ordin.
+ ART. 2
+ Direcţia generală învăţământ preuniversitar, Direcţia generală minorităţi şi relaţia cu Parlamentul - Direcţia minorităţi,
+Direcţia generală economică, inspectoratele şcolare judeţene/al municipiului Bucureşti şi unităţile de învăţământ
+preuniversitar duc la îndeplinire prevederile prezentului ordin.
+ ART. 3
+ Prezentul ordin se publică în Monitorul Oficial al României, Partea I.
+ Ministrul educaţiei şi cercetării,
+ Cristina Monica Anisie
+ Bucureşti, 10 septembrie 2020.
+ Nr. 5.545.
+ ANEXĂ
+ METODOLOGIE-CADRU
+privind desfăşurarea activităţilor didactice prin intermediul tehnologiei şi al internetului, precum şi pentru
+prelucrarea datelor cu caracter personal
+ CAPITOLUL I
+ Dispoziţii generale
+ ART. 1
+ (1) Prezenta metodologie-cadru reglementează modalitatea de desfăşurare a activităţilor didactice prin intermediul
+tehnologiei şi al internetului, precum şi prelucrarea datelor cu caracter personal ale participanţilor la acest tip de activităţi.
+ (2) În sensul prezentei metodologii, termenii de mai jos au următoarele semnificaţii:
+ a) prin părinte se înţelege părintele, tutorele legal instituit sau susţinătorul legal al elevului minor;
+ b) prin participant la activităţile desfăşurate prin intermediul tehnologiei şi al internetului se înţelege: cadrul didactic,
+preşcolarul, elevul, persoana prevăzută la lit. a) sau un membru al familiei în grija/supravegherea căruia este încredinţat
+elevul minor;
+ c) prin unităţi de învăţământ se înţeleg: unităţile de învăţământ de nivel preşcolar, gimnazial, liceal, profesional, palatele
+copiilor, cluburile elevilor, cluburile sportive şcolare.
+ ART. 2
+ Lista definiţiilor termenilor/expresiilor/noţiunilor utilizate în cuprinsul prezentei metodologii:
+ a) activitatea didactică prin intermediul tehnologiei şi al internetului este o formă de organizare a procesului didactic ce
+implică înlocuirea orelor de predare-învăţare-evaluare, care presupun prezenţa fizică a preşcolarilor/elevilor în sala de curs,
+cu activităţi de studiu individual şi activităţi didactice în sistem online. Activitatea este organizată de către cadrele didactice,
+acestea asigurând continuitatea procesului didactic prin intermediul tehnologiei şi al internetului;
+ b) mediul educaţional virtual - ansamblu de mijloace educaţionale digitale şi de comunicare care asigură desfăşurarea
+procesului educaţional prin activităţi specifice organizate prin intermediul tehnologiei şi al internetului, precum:
+ - platforme digitale educaţionale sau destinate creării şi partajării resurselor educaţionale deschise (RED);
+ - aplicaţii destinate comunicării prin intermediul tehnologiei şi al internetului specifice dispozitivelor: desktop, laptop,
+tabletă, telefon, cu ajutorul cărora se poate comunica în sistem de videoconferinţă;
+ - resurse informaţionale digitale - se referă la resurse educaţionale deschise de tip lecţie, test, tutorial etc. disponibile pe
+platforme digitale educaţionale, precum şi alte resurse de tip text, imagine, modele etc. ce pot fi folosite în procesul
+educaţional;
+ c) formele de comunicare prin intermediul tehnologiei şi al internetului:
+ - sincronă - desfăşurată într-un mediu virtual de învăţare, cu participarea simultană a preşcolarilor/elevilor, a cadrelor
+didactice, eventual şi a părinţilor/reprezentanţilor legali;
+ - asincronă - desfăşurată într-un mediu virtual de învăţare, în cadrul căreia preşcolarii/elevii şi cadrele didactice nu sunt
+conectaţi simultan;
+ - mixtă - desfăşurată atât sincron, cât şi asincron.
+ CAPITOLUL II
+ Principii aplicabile. Aspecte privind securitatea în mediul educaţional virtual şi gestionarea datelor cu caracter
+personal
+ ART. 3
+ Principiile specifice care guvernează procesul didactic prin activităţi-suport pentru învăţarea prin intermediul tehnologiei
+şi al internetului, conform prevederilor Legii educaţiei naţionale nr. 1/2011, cu modificările şi completările ulterioare, sunt:
+ a) principiul echităţii - în baza căruia accesul la învăţare se realizează fără discriminare;
+ b) principiul calităţii - în baza căruia activităţile de învăţământ se raportează la standarde de referinţă şi la bune practici
+naţionale şi internaţionale;
+ c) principiul descentralizării - în baza căruia deciziile principale se iau de către actorii implicaţi direct în proces;
+ d) principiul asigurării egalităţii de şanse;
+ e) principiul centrării educaţiei pe beneficiarii acesteia;
+ f) principiul participării şi responsabilităţii părinţilor.
+ ART. 4
+ (1) Securitatea în mediul educaţional virtual se realizează conform directivelor UE privind securitatea cibernetică, precum
+şi prelucrarea datelor cu caracter personal. În organizarea şi desfăşurarea activităţilor în mediul virtual se asigură respectarea
+cerinţelor privind protecţia datelor cu caracter personal, conform prevederilor Regulamentului (UE) 2016/679 al
+Parlamentului European şi al Consiliului Uniunii Europene din 27 aprilie 2016 privind protecţia persoanelor fizice în ceea
+ce priveşte prelucrarea datelor cu caracter personal şi privind libera circulaţie a acestor date şi de abrogare a Directivei
+95/46/CE (Regulamentul general privind protecţia datelor), denumit în continuare Regulamentul (UE) 2016/679.
+ (2) Măsurile de securitate, ca părţi integrate ale platformelor digitale educaţionale utilizate în mediul educaţional virtual,
+şi de protecţie a sănătăţii elevilor/preşcolarilor în perioada utilizării echipamentelor digitale se stabilesc pentru desfăşurarea
+activităţilor educaţionale.
+ (3) Prelucrarea, de către unitatea de învăţământ, a datelor cu caracter personal ale participanţilor la activităţile desfăşurate
+prin intermediul tehnologiei şi al internetului se realizează în vederea îndeplinirii obligaţiei legale care revine unităţii de
+învăţământ de asigurare a dreptului la învăţătură, prin garantarea accesului şi a desfăşurării efective a procesului educaţional
+în cazul în care procesul educaţional nu se poate derula faţă în faţă, conform prevederilor legale în vigoare.
+ (4) Categorii de date cu caracter personal care trebuie prelucrate cu respectarea principiilor legate de prelucrarea datelor
+cu caracter personal prevăzute la art. 5 din Regulamentul (UE) 2016/679 sunt:
+ a) numele şi prenumele preşcolarilor/elevilor, numele şi prenumele cadrelor didactice care utilizează aplicaţia/platforma
+educaţională informatică;
+ b) imaginea, vocea participanţilor, după caz;
+ c) mesajele, videoclipurile, fişierele expediate sau orice alte materiale care conţin date prelucrate prin utilizarea
+aplicaţiei/platformei educaţionale informatice;
+ d) rezultatele evaluării;
+ e) datele de conectare la aplicaţia/platforma educaţională utilizată pentru participare la cursurile online: nume de utilizator
+şi parolă de acces.
+ (5) Ca măsură de protecţie a datelor cu caracter personal, prelucrate cu ocazia utilizării aplicaţiilor/platformelor
+educaţionale informatice, se interzice înregistrarea activităţilor desfăşurate online.
+ ART. 5
+ (1) Unitatea de învăţământ, în calitate de operator de date cu caracter personal, are obligaţia de a institui o serie de măsuri
+tehnice şi organizatorice privind protejarea şi păstrarea datelor cu caracter personal care să vizeze:
+ a) securitatea în mediul online;
+ b) asigurarea confidenţialităţii datelor;
+ c) preîntâmpinarea riscului pierderii de date;
+ d) împiedicarea modificării datelor cu caracter personal;
+ e) interzicerea accesului neautorizat la datele cu caracter personal.
+ (2) Conducerea unităţii de învăţământ ia măsuri cu privire la furnizarea informaţiilor prevăzute la art. 13 din
+Regulamentul (UE) 2016/679: identitatea şi datele de contact ale unităţii de învăţământ şi, după caz, ale reprezentantului
+acesteia, scopurile în care sunt prelucrate datele cu caracter personal, precum şi temeiul juridic al prelucrării, destinatarii sau
+categoriile de destinatari ai datelor cu caracter personal, perioada pentru care vor fi stocate datele cu caracter personal,
+drepturile persoanelor vizate.
+ (3) Prin măsurile dispuse, unitatea de învăţământ trebuie să facă dovada păstrării în condiţii de siguranţă a datelor cu
+caracter personal, aşa cum au fost definite la art. 4 alin. (4).
+ ART. 6
+ Participanţii la activităţile de învăţare desfăşurate prin intermediul tehnologiei şi al internetului au următoarele obligaţii:
+ a) răspund pentru toate mesajele, videoclipurile, fişierele expediate sau pentru orice alte materiale prelucrate prin
+utilizarea aplicaţiei/platformei educaţionale informatice;
+ b) de a utiliza aplicaţia/platforma educaţională informatică doar în conformitate cu prevederile legale;
+ c) de a nu înregistra, disemina, folosi informaţii, care conţin date cu caracter personal, în alt mod care excede scopului
+prelucrării acestor date.
+ ART. 7
+ (1) Datele cu caracter personal prevăzute la art. 4 alin. (4) sunt prelucrate exclusiv în scopul derulării activităţii didactice.
+ (2) Orice prelucrare a datelor cu caracter personal efectuată de către unitatea de învăţământ în afara scopului vizat,
+prevăzut la alin. (1), constituie o încălcare a prevederilor legale.
+ CAPITOLUL III
+ Etape de implementare a activităţilor didactice prin intermediul tehnologiei şi al internetului la nivelul unităţilor
+de învăţământ
+ ART. 8
+ În vederea organizării şi desfăşurării activităţilor didactice prin intermediul tehnologiei şi al internetului, unitatea de
+învăţământ va parcurge următoarele etape:
+ a) evaluarea capacităţii de a desfăşura activitatea didactică prin intermediul tehnologiei şi al internetului, în vederea
+stabilirii necesarului de resurse informaţionale şi de resurse umane formate;
+ b) identificarea de soluţii, în colaborare cu alte autorităţi şi instituţii publice, organizaţii nonguvernamentale, parteneri
+economici, pentru asigurarea resurselor desfăşurării activităţii în unităţile de învăţământ;
+ c) asigurarea de resurse pentru familiarizarea cadrelor didactice cu aplicaţii, platforme şi alte resurse educaţionale,
+respectiv oferte de seminare online, cursuri online, tutoriale video;
+ d) colectarea datelor statistice cu privire la accesul preşcolarilor/elevilor la mijloacele tehnologiei, servicii de internet,
+telefonie, radio şi TV, platforme şi resurse disponibile, în vederea proiectării activităţii-suport pentru învăţarea prin
+intermediul tehnologiei şi al internetului;
+ e) implementarea soluţiilor identificate, în unităţi de învăţământ;
+ f) valorificarea rezultatelor obţinute prin monitorizare şi feedback, pentru îmbunătăţirea activităţilor didactice prin
+intermediul tehnologiei şi al internetului.
+ CAPITOLUL IV
+ Roluri specifice ale factorilor implicaţi în organizarea şi desfăşurarea activităţilor didactice pentru învăţarea prin
+intermediul tehnologiei şi al internetului
+ ART. 9
+ Ministerul Educaţiei şi Cercetării (MEC) are următoarele atribuţii:
+ a) coordonează şi monitorizează, prin inspectoratele şcolare, organizarea şi desfăşurarea activităţilor didactice prin
+intermediul tehnologiei şi al internetului, în învăţământul preuniversitar de stat;
+ b) întreprinde măsuri, în colaborare cu Ministerul Afacerilor Interne, Ministerul Transporturilor, Infrastructurii şi
+Comunicaţiilor, Ministerul Lucrărilor Publice, Dezvoltării şi Administraţiei, administraţia publică locală, alte autorităţi ale
+administraţiei publice centrale sau locale, pentru facilitarea accesului preşcolarilor/elevilor la tehnologie şi internet;
+ c) pune la dispoziţia cadrelor didactice şi elevilor/preşcolarilor, în colaborare cu autorităţi şi instituţii publice, organizaţii
+nonguvernamentale, operatori economici, resurse educaţionale deschise prin intermediul tehnologiei şi al internetului,
+aplicaţii digitale, emisiuni TV şi radio şi alte resurse care pot facilita activitatea didactică;
+ d) elaborează, dezvoltă şi diseminează, prin Centrul Naţional de Politici şi Evaluare în Educaţie (CNPEE), modele de
+teste şi bareme de evaluare necesare pregătirii individuale pentru susţinerea examenelor naţionale, precum şi resurse
+educaţionale deschise care pot fi utilizate de către cadrele didactice în activitatea pe care o desfăşoară.
+ ART. 10
+ Inspectoratele şcolare judeţene/al municipiului Bucureşti (ISJ/ISMB) au/are următoarele atribuţii:
+ a) coordonează, prin inspectorii şcolari generali/generali adjuncţi, activitatea didactică prin intermediul tehnologiei şi al
+internetului, realizată la nivelul unităţilor de învăţământ din judeţ/municipiul Bucureşti;
+ b) evaluează capacitatea unităţilor de învăţământ din subordine de a desfăşura activitatea-suport de învăţare prin
+intermediul tehnologiei şi al internetului, în vederea stabilirii necesarului de resurse informaţionale şi de resurse umane
+formate;
+ c) identifică soluţii, în colaborare cu alte autorităţi şi instituţii publice, organizaţii nonguvernamentale, parteneri
+economici, pentru asigurarea premiselor desfăşurării activităţii în unităţile de învăţământ din subordine;
+ d) acordă sprijin, prin inspectorii şcolari, cadrelor didactice în:
+ - proiectarea activităţilor de învăţare prin intermediul tehnologiei şi al internetului;
+ - elaborarea unor exemple de fişe de lucru în vederea consolidării învăţării preşcolarilor/elevilor;
+ - stabilirea sarcinilor de lucru, a proiectelor/portofoliilor care sprijină activitatea didactică prin intermediul tehnologiei şi
+al internetului;
+ - prezentarea de resurse educaţionale care pot fi utilizate în activitatea didactică prin intermediul tehnologiei şi al
+internetului;
+ e) asigură, prin informaticieni/personal de specialitate, asistenţă tehnică unităţilor de învăţământ inclusiv pentru activarea
+licenţelor privind utilizarea platformelor;
+ f) asigură, prin CCD, sprijin/consiliere, prin programe de formare/sesiuni de instruire etc., pentru personalul didactic.
+ ART. 11
+ Conducerea unităţii de învăţământ are următoarele atribuţii:
+ a) informează preşcolarii/elevii şi părinţii acestora asupra modalităţii de organizare a activităţii didactice prin intermediul
+tehnologiei şi al internetului în această perioadă, inclusiv cu privire la drepturile şi obligaţiile pe care le au;
+ b) evaluează capacitatea unităţii de învăţământ de a desfăşura activitatea didactică prin intermediul tehnologiei şi al
+internetului şi stabileşte necesarul de resurse informaţionale şi de resurse umane;
+ c) stabileşte măsuri pentru buna desfăşurare a activităţii didactice de către toate cadrele didactice şi preşcolarii/elevii din
+unitatea de învăţământ;
+ d) întreprinde demersuri către autorităţile locale pentru asigurarea dispozitivelor şi a conexiunii la internet pentru
+preşcolarii/elevii care nu dispun de mijloacele necesare pentru desfăşurarea activităţilor prin intermediul tehnologiei şi al
+internetului;
+ e) gestionează baza materială cuprinzând dispozitive electronice cu conexiune la internet;
+ f) repartizează, prin încheierea unui contract de comodat/prin proces-verbal de predare-primire, dispozitive conectate la
+internet preşcolarilor/elevilor care nu dispun de aceste mijloace;
+ g) stabileşte împreună cu cadrele didactice şi profesorii diriginţi platformele gratuite, aplicaţiile şi resursele educaţionale
+deschise care se recomandă a fi utilizate în activitate;
+ h) sprijină cadrele didactice şi preşcolarii/elevii să îşi creeze conturi de e-mail şi de acces la platformele şi aplicaţiile
+electronice utilizate la nivelul unităţii de învăţământ;
+ i) identifică şi aplică modalităţi de susţinere a activităţii pentru posibile cazuri speciale, inclusiv pentru preşcolarii/elevii
+cu cerinţe educaţionale speciale (CES);
+ j) monitorizează modul în care se desfăşoară activitatea didactică prin intermediul tehnologiei şi al internetului.
+ ART. 12
+ Profesorii diriginţi/Profesorii pentru învăţământ primar/Învăţătoarele/Profesorii pentru învăţământul
+preşcolar/Educatoarele au următoarele atribuţii:
+ a) informează elevii şi părinţii acestora despre modalitatea de organizare a activităţii didactice prin intermediul
+tehnologiei şi al internetului în această perioadă, inclusiv cu privire la drepturile şi obligaţiile pe care le au;
+ b) coordonează activitatea clasei şi colaborează cu celelalte cadre didactice în vederea asigurării continuităţii participării
+preşcolari/elevilor la activitatea de învăţare prin intermediul tehnologiei şi al internetului;
+ c) participă la stabilirea platformelor, a aplicaţiilor şi a resurselor educaţionale deschise care se recomandă a fi utilizate în
+activitatea desfăşurată;
+ d) transmit preşcolarilor/elevilor de la grupa/clasa pe care o coordonează programul stabilit la nivelul unităţii de
+învăţământ, precum şi alte informaţii relevante pentru facilitarea învăţării prin intermediul tehnologiei şi al internetului;
+ e) oferă consiliere preşcolarilor/elevilor grupei/clasei pentru participarea acestora la activităţile didactice prin intermediul
+tehnologiei şi al internetului;
+ f) menţin comunicarea cu părinţii preşcolarilor/elevilor;
+ g) intervin în soluţionarea unor situaţii specifice cu privire la desfăşurarea activităţii didactice în care sunt implicaţi
+preşcolarii/elevii grupei/clasei.
+ ART. 13
+ Cadrele didactice au următoarele atribuţii:
+ a) proiectează şi realizează activităţile didactice din perspectiva principiilor curriculare şi a celor privind învăţarea prin
+intermediul tehnologiei şi al internetului;
+ b) elaborează, adaptează, selectează resurse educaţionale deschise, sesiuni de învăţare pe platforme educaţionale,
+aplicaţii, precum şi alte categorii de resurse care pot fi utilizate;
+ c) proiectează activităţile-suport pentru învăţarea prin intermediul tehnologiei şi al internetului;
+ d) elaborează instrumente de evaluare aplicabile prin intermediul tehnologiei şi al internetului, pentru înregistrarea
+progresului preşcolarilor/elevilor;
+ e) stabilesc împreună cu celelalte cadre didactice un program optim pentru predare-învăţare-evaluare astfel încât să se
+respecte curba de efort a elevilor şi să se evite supraîncărcarea acestora cu sarcini de lucru.
+ ART. 14
+ Elevii au următoarele responsabilităţi:
+ a) participă la activităţile stabilite de cadrele didactice şi de către conducerea unităţii de învăţământ, conform programului
+comunicat, precum şi informaţiilor transmise de către profesorii diriginţi/profesorii pentru învăţământ
+primar/învăţătoare/profesorii pentru învăţământul preşcolar/educatoare;
+ b) rezolvă şi transmit sarcinile de lucru în termenele şi condiţiile stabilite de către cadrele didactice, în vederea
+valorificării activităţii desfăşurate prin intermediul tehnologiei şi internetului;
+ c) au o conduită adecvată statutului de elev, dezvoltând comportamente şi atitudini prin care să se asigure un climat
+propice mediului de învăţare;
+ d) nu comunică altor persoane datele de conectare la platforma destinată învăţământului prin intermediul tehnologiei şi al
+internetului;
+ e) nu înregistrează activitatea desfăşurată în mediul online, în conformitate cu legislaţia privind protecţia datelor cu
+caracter personal, conform prevederilor Regulamentului (UE) 2016/679, precum şi ale art. 4 alin. (4) din prezenta
+metodologie;
+ f) au obligaţia de a participa la activităţile desfăşurate prin intermediul tehnologiei şi al internetului; în caz contrar, elevul
+este considerat absent şi se consemnează absenţa în catalog, cu excepţia situaţiilor justificate;
+ g) au un comportament care să genereze respect reciproc, un mediu propice desfăşurării orelor de curs.
+ ART. 15
+ Părinţii au următoarele atribuţii:
+ a) asigură participarea copiilor la activităţile didactice organizate de către unitatea de învăţământ prin intermediul
+tehnologiei şi al internetului, urmărind crearea unui mediu fizic sigur, prietenos şi protectiv pentru copil în timpul
+desfăşurării activităţii, promovarea unui comportament pozitiv, aprecierea progresului înregistrat de preşcolar/elev,
+încurajarea, motivarea şi responsabilizarea acestuia cu privire la propria formare;
+ b) menţin comunicarea cu profesorul diriginte/învăţătorul şi celelalte cadre didactice;
+ c) sprijină preşcolarul/elevul, dacă este cazul, în primirea şi transmiterea sarcinilor de lucru, în termenele stabilite;
+ d) transmit profesorului diriginte/profesorului pentru învăţământ primar/învăţătoarei/profesorului pentru învăţământul
+preşcolar/educatoarei feedbackul referitor la organizarea şi desfăşurarea activităţii de predare-învăţare-evaluare prin
+intermediul tehnologiei şi al internetului.
+ CAPITOLUL V
+ Aspecte metodologice privind organizarea şi desfăşurarea activităţii didactice prin intermediul tehnologiei şi al
+internetului în unităţile de învăţământ preuniversitar
+ ART. 16
+ (1) În proiectarea şi organizarea activităţii didactice prin intermediul tehnologiei şi al internetului se respectă prevederile
+planurilor-cadru şi ale programelor şcolare în vigoare.
+ (2) În proiectarea şi organizarea activităţii didactice prin intermediul tehnologiei şi al internetului se vor avea în vedere:
+ a) selectarea informaţiilor/a experienţelor anterioare ale elevilor şi valorificarea acestora;
+ b) realizarea/selectarea/adaptarea materialelor/resurselor specifice pentru facilitarea procesului educaţional;
+ c) crearea unei comunităţi de învăţare;
+ d) aplicarea sarcinilor de lucru, astfel încât să se asigure pentru toţi preşcolarii/elevii dobândirea competenţelor specifice
+particularităţilor de vârstă;
+ e) încurajarea contribuţiilor individuale, a reflecţiei etc.
+ (3) Activităţile didactice prin intermediul tehnologiei şi al internetului vor urmări dezvoltarea competenţelor elevilor,
+fixarea şi consolidarea cunoştinţelor, educaţia remedială, pregătirea elevilor pentru susţinerea evaluărilor şi examenelor
+naţionale.
+ ART. 17
+ (1) Materialele didactice utilizate în format digital pot fi din categoria: manuale şcolare, auxiliare curriculare
+aprobate/avizate de către MEC, ghiduri, broşuri, platforme online, dar şi diverse aplicaţii, platforme, resurse recomandate de
+către MEC, de către ISJ/ISMB sau de către conducerea unităţii de învăţământ (spre exemplu, la învăţământul primar şi
+gimnazial se utilizează, cu precădere, manualele digitale pentru clasele I - a VIII-a existente pe website-ul CNPEE:
+www.manuale.edu.ro).
+ (2) Materialele didactice trebuie să fie accesibile pentru toţi preşcolarii/elevii din formaţiunea de studiu.
+ (3) Cadrele didactice pot elabora şi utiliza orice alte materiale educaţionale, în conformitate cu programa şcolară în
+vigoare.
+ ART. 18
+ (1) În activitatea didactică prin intermediul tehnologiei şi al internetului se pot folosi, adapta şi redistribui liber, ţinând
+cont de drepturile de autor, resurse educaţionale deschise (RED) - materiale pentru învăţare, predare, cercetare sau alte 
+scopuri educaţionale, cum ar fi: cursuri, proiecte de lecţii, prezentări, cărţi, manuale, teme pentru acasă, chestionare,
+activităţi în clasă sau în laborator, jocuri, simulări, teste, resurse audio sau video etc., puse la dispoziţie în format digital sau
+fizic şi la care există acces liber.
+ (2) Materialele utilizate de către cadrele didactice în procesul de predare-învăţare-evaluare prin intermediul tehnologiei şi
+al internetului şi încărcate pe platforme dedicate constituie material didactic.
+ ART. 19
+ (1) În organizarea şi desfăşurarea activităţii didactice prin intermediul tehnologiei şi al internetului, cadrul didactic
+verifică sistematic realizarea sarcinilor de lucru de către preşcolari/elevi şi îi încurajează prin oferirea feedbackului
+constructiv/pozitiv cu accent permanent pe proces, soluţii şi pe rezultat, nu pe consecinţe. În procesul evaluării sarcinilor de
+lucru se recomandă utilizarea unor tehnici de colaborare în perechi sau în grupuri mici, încurajarea elevilor să aplice
+autoevaluarea şi evaluarea reciprocă.
+ (2) Se recomandă ca feedbackul privind activitatea desfăşurată de elevi să fie în raport cu progresul şi potenţialul
+fiecăruia.
+ (3) În elaborarea sarcinilor de lucru trebuie să se urmărească respectarea particularităţilor de vârstă ale elevilor în ceea ce
+priveşte resursa de timp, nivelul de înţelegere al acestora şi gradul de dificultate a itemilor. Sarcinile de lucru trebuie să fie
+creative, să nu conducă la pierderea interesului elevilor faţă de învăţare, la oboseală fizică şi emoţională, la reducerea
+timpului destinat unor activităţi recreative, familiale sau comunitare, inclusiv a timpului destinat somnului, alimentaţiei etc.
+ CAPITOLUL VI
+ Desfăşurarea activităţii didactice în comunităţi dezavantajate în care cadrele didactice şi elevii au acces limitat la
+tehnologie
+ ART. 20
+ (1) În comunităţile dezavantajate în care cadrele didactice şi elevii au acces limitat la tehnologie, inspectoratele şcolare şi
+conducerea unităţilor de învăţământ, cu sprijinul autorităţilor locale şi al altor parteneri, iau măsuri pentru asigurarea
+activităţii de suport pentru învăţarea prin mijloace alternative, altele decât tehnologie şi/sau internet.
+ (2) Se recomandă proiectarea de sarcini de lucru individualizate, în corespondenţă cu cerinţele curriculare ale
+disciplinelor din planul de învăţământ şi adaptate nevoilor fiecărui elev. Sarcinile de lucru trebuie să fie stabilite doar în
+baza conţinuturilor care au fost predate în clasă şi să fie centrate pe analiză şi aplicare.
+ (3) Transmiterea sarcinilor de lucru către elevi trebuie să se realizeze respectând condiţiile impuse; după caz, pot fi
+utilizate transmisiunile radio şi TV locale, precum şi serviciile comunitare puse la dispoziţia cetăţenilor de către autoritatea
+locală, pentru distribuirea materialelor.
+ (4) În situaţia în care majoritatea preşcolarilor/elevilor au acces limitat la mijloacele tehnologiei şi/sau internetului,
+activitatea cadrelor didactice care predau la clasele respective se va centra pe activităţi de dezvoltare de resurse educaţionale
+specifice recuperării accelerate la întoarcerea în unităţile de învăţământ.
+ (5) În situaţia în care cadrele didactice au acces limitat la mijloacele tehnologiei şi/sau internetului, activitatea acestora se
+va desfăşura utilizându-se alte resurse educaţionale, stabilite în acord cu directorul unităţii de învăţământ.
+ CAPITOLUL VII
+ Evaluarea elevilor
+ ART. 21
+ În cadrul activităţilor de predare-învăţare-evaluare prin intermediul tehnologiei şi al internetului, progresul educaţional al
+elevilor poate fi evaluat de cadrele didactice, prin acordarea de note/calificative, în conformitate cu legislaţia în vigoare,
+utilizând instrumente specifice de evaluare.
+ CAPITOLUL VIII
+ Dispoziţii finale
+ ART. 22
+ Conducerile unităţilor de învăţământ, cadrele didactice şi personalul didactic auxiliar sunt responsabili pentru organizarea
+şi desfăşurarea, în condiţii de calitate, a activităţilor didactice prin intermediul tehnologiei şi al internetului.
+ ART. 23
+ Unităţile de învăţământ elaborează pe baza prezentei metodologii-cadru proceduri proprii privind activităţile didactice
+desfăşurate prin intermediul tehnologiei şi al internetului, precum şi pentru prelucrarea datelor cu caracter personal.
+ ---------------
