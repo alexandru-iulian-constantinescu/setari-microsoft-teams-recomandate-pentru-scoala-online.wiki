@@ -2,7 +2,7 @@
 *Elevii nu ar trebui sa aiba dreptul de a crea intalniri, nici macar in clasa lor si pe canalele autorizate. Acestea ar trebui postate doar de profesori. Altfel, pot aparea intalniri multiple, unii elevi vor fi intr-o intalnire, altii in alta, profesorul in alta.
 *Mai mult, elevii au permisiunea sa posteze si in alta clasa decat a lor.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-prea-relaxate-la-canale.jpg]]
-*Setari pentru rezolvarea problemei in https://admin.teams.microsoft.com/. Aceasta politica se aplica la nivel global
+*Setari pentru rezolvarea problemei in https://admin.teams.microsoft.com/. Aceasta politica se aplica la nivel global, prin copiere din politica ''Educație (elev de școală primară utilizând învățarea la distanță)'', urmand aplicarea unei politici permisive doar pentru profesori, vezi [[Permisiuni profesori]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-politici-privind-intalnirea.jpg]]
 *Ca urmare a setarii, elevul nu are permisiunea de creare intalniri
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-fara-permisiuni-creare-intalniri.jpg]]
