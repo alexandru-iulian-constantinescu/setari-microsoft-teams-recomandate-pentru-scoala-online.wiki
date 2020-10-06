@@ -1,4 +1,4 @@
 =Loguri la nivel de utilizator=
-*Din logurile la nivel de utilizator, putem identifica, pentru fiecare intalnire, IP-ul de la care s-a conectat, calitate convorbirii, sistemul de operare utilizator, dar nu exista date privind actiuni de "vandalizare" ( eliminarea din intalnire a colegilor/ oprirea microfonului).
+*Din logurile la nivel de utilizator, putem identifica, pentru fiecare intalnire, IP-ul de la care s-a conectat, calitate convorbirii, sistemul de operare utilizator, dar nu exista date privind actiuni de "vandalizare" ( eliminarea din intalnire a colegilor/ oprirea microfonului), pentru [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-loguri-la-nivel-utilizator.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-loguri-la-nivel-utilizator-depanare.jpg]]
