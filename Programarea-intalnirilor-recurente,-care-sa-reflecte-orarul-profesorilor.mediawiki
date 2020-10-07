@@ -6,3 +6,5 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-adaugare-intalnire-recurenta-in-calendar-pornind-de-pe-canal.jpg]]
 *Teams Calendar actualizarea unei serii
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-actualizarea-unei-serii.jpg]]
+=Anularea ocurentelor intalnirilor in perioada sarbatorilor legale sau vacantelor=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-anulare-ocurenta-vacante-sarbatori.jpg]]
