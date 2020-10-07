@@ -1,5 +1,5 @@
 =[[Setari generale]]=
-*Aceste setari sunt comune administratorilor IT, profesorilor si elevilor
+*Aceste [[setari generale|setari]] sunt comune administratorilor IT, profesorilor si elevilor
 =Fluxul intalnirilor online=
 *Nu recomand intalnirea spontana
 *Uneori, profesorii nu stiu si atunci intra intr-o intalnire organizata de elev
