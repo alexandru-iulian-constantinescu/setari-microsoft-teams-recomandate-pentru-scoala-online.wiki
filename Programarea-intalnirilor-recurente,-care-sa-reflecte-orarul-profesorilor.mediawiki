@@ -16,9 +16,13 @@
 *In prealabil, trebuie sa parcuga pasul recomandat elevilor: [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-admin-orar-complet.jpg]]
 ==Din perspectiva elevilor==
+===Vizualizare din calendar===
+*In prealabil, trebuie setat [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
 *Materiile unui elev din clasa a 5B (in printscreen apar doar matematica si romana)
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-5b-toate-materiile.jpg]]
 *Materiile unui elev din clasa a 8A (in printscreen apar doar matematica si romana)
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-8a-toate-materiile.jpg]]
+===Vizualizare de pe canal===
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-intalniri-recurente-pe-canal.jpg]]
 =[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]=
 *Pasul recomandat elevilor
