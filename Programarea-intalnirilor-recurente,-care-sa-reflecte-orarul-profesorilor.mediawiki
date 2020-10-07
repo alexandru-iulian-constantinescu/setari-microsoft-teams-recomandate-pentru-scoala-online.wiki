@@ -13,6 +13,9 @@
 =Viziunea asupra calendarului=
 ==Din perspectiva administratorului IT==
 *In prealabil, trebuie sa parcuga pasul recomandat elevilor: [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-admin-orar-complet.jpg]] 
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-admin-orar-complet.jpg]]
+==Din perspectiva elevilor==
+*Toate materiile unui elev din clasa 5B
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-5b-toate-materiile.jpg]]
 =[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]=
 *Pasul recomandat elevilor
