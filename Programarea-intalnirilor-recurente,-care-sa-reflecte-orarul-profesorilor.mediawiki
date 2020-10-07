@@ -1,3 +1,4 @@
+*ToDo '''de ce administratorul IT nu le poate programa in numele profesorilor'''
 *Recomandare denumire Matematica + numele clasei ( exemplu Matematic 5B), pentru ca, in modul de vizualizare calendar, Microsoft nu afiseaza echipa+ canalul ( adica clasa) pe care are loc intalnirea
 *''Microsoft bug'':  Dupa ce ati programat o intalnire in calendar, apare un icon care se roteste, tipic pentru status-ul ''pending''. Se rezolva facand click in orice alt meniu ( teme/echipe) si revenire. Astfel, va face refresh ok
 *Calendarul incepe de la miezul noptii, daca nu se vad intalnirile, deruleaza in perioada orelor de lucru
