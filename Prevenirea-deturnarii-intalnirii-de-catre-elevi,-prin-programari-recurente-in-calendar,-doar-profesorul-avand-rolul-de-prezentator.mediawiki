@@ -19,6 +19,7 @@
 **Pornirea sau oprirea înregistrării 
 =Solutii=
 ==Varianta ideala la nivel de adminstrator IT al institutiei de invatamant==
+*Varianta global policy one click!!! Apoi sa recomande profesorilor [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 ==Varianta suboptimala la nivelul profesorului==
 *Daca nu seteaza administratorul IT, profesorul trebuie sa editeze optiunile de fiecare data. Este consumator de timp. Cadrul didactic este recomnadat sa cunoasca faptul ca exista o varianta mai optimizat, global la nivel de organizatie.
 *Ca sa nu repete operatiunea saptamanal, recomand [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
