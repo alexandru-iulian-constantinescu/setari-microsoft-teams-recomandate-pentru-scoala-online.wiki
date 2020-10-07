@@ -1,5 +1,6 @@
 *Daca ar fi sa lecturati un singur articol, recomand '''[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]'''. Rezolvarea acestei probleme a fost elementul declansator, pentru a scrie o documentatie mai ampla.
 =[[ToDo]]=
+=[[Setari generale]]=
 =Pentru administratori IT=
 ==[[Linkuri de administrare]]==
 ==Ghid de bune practici==
