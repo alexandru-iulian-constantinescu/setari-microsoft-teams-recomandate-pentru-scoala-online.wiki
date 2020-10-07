@@ -1,5 +1,8 @@
 *Recomandare denumire Matematica + numele clasei ( exemplu Matematic 5B), pentru ca, in modul de vizualizare calendar, Microsoft nu afiseaza echipa+ canalul ( adica clasa) pe care are loc intalnirea
 *''Microsoft bug'':  Dupa ce ati programat o intalnire in calendar, apare un icon care se roteste, tipic pentru status-ul ''pending''. Se rezolva facand click in orice alt meniu ( teme/echipe) si revenire. Astfel, va face refresh ok
 *Calendarul incepe de la miezul noptii, daca nu se vad intalnirile, deruleaza in perioada orelor de lucru
+=Setari intalniri recurente=
+==Pornind de pe un canal==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-adaugare-intalnire-recurenta-in-calendar-pornind-de-pe-canal.jpg]]
 *Teams Calendar actualizarea unei serii
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-actualizarea-unei-serii.jpg]]
