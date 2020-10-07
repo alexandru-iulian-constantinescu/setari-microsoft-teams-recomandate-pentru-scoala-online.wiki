@@ -21,7 +21,9 @@
 ==[[Moderarea canalelor]]==
 =Pentru elevi=
 ==[[Recomandari elevi]]==
-
+=Despre prezenta documentatie=
+==Pentru vizualizarea detaliilor unor imagini, recomand deschitarea intr-un tab de browser separat==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/github-recomandare-open-image-new-tab.jpg]]
 
 
 
