@@ -1,5 +1,10 @@
+=Flulxul intalnirilor online=
+*Nu recomand intalnirea spontana
+*Uneori, profesorii nu stiu si atunci intra intr-o intalnire organizata de elev
+*Varianta recomandata este '''[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]''', respectand si setarile de la [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
+
 =Documentatie structurata in articole dedicate=
-*[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
+
 *[[Managementul temelor si fisierelor]]
 *[[Moderarea canalelor]]
 =Alte recomandari=
