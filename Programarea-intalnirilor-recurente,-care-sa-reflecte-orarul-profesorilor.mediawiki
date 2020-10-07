@@ -8,6 +8,8 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-actualizarea-unei-serii.jpg]]
 ==Anularea ocurentelor intalnirilor in perioada sarbatorilor legale sau vacantelor==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-anulare-ocurenta-vacante-sarbatori.jpg]]
+=Editarea unei serii de intalniri=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-editare-serie.jpg]]
 =Viziunea asupra calendarului=
 ==Din perspectiva administratorului IT==
 *In prealabil, trebuie sa parcuga pasul recomandat elevilor: [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
