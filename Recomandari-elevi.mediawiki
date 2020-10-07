@@ -5,3 +5,4 @@
 =Adaugare/Acceptarea intalnirilor recurente, programate de profesori, in calendarul personal=
 *Este vorba de intalnirile programate conform recomandarilor [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-acceptare-intalnire-recurenta.jpg]]
+==[[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Din_perspectiva_elevilor]]==
