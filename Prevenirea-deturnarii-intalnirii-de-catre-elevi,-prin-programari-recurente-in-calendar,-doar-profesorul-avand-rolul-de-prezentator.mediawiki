@@ -24,9 +24,7 @@
 *Daca nu seteaza administratorul IT, profesorul trebuie sa editeze optiunile de fiecare data. Este consumator de timp. Cadrul didactic este recomnadat sa cunoasca faptul ca exista o varianta mai optimizat, global la nivel de organizatie.
 *Ca sa nu repete operatiunea saptamanal, recomand [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 ==Optiuni privind intalnirea==
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-editare-intalnire.jpg]]
-*Primul pas: ''Editarea unei serii de intalniri''
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-editare-serie.jpg]]
+*Primul pas '''[[editarea unei intalniri#editarea unei serii]]'''
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
 *Nota : Aceasta setare se face DOAR de catre organizatorul conferintei, nu de catre participanti, dupa ce s-a programat intalnirea ( aceasta optiune se deschide numai in browser). Precizare: Setarea ca profesorul sa fie doar prezentator se face dupa ce a intalnirea a fost creata ( meniul "Optiuni privind intalnirea" nu apare initial).
 Citam din https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019
