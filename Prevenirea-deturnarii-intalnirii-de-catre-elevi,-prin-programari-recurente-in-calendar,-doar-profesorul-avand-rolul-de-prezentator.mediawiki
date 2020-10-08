@@ -24,6 +24,7 @@
 *Daca nu seteaza administratorul IT, profesorul trebuie sa editeze optiunile de fiecare data. Este consumator de timp. Cadrul didactic este recomnadat sa cunoasca faptul ca exista o varianta mai optimizat, global la nivel de organizatie.
 *Ca sa nu repete operatiunea saptamanal, recomand [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 ==Optiuni privind intalnirea==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-editare-intalnire.jpg]]
 *Primul pas: ''Editarea unei serii de intalniri''
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-editare-serie.jpg]]
 *Ca sa faca lucrurile mai dificile, ''Optiunile privind intalnirea'', nu sunt editabile la prima salvare a intalnirii
