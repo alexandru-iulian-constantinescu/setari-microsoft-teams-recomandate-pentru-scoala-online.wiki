@@ -1,0 +1,4 @@
+=Intalnire simpla=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-editare-intalnire.jpg]]
+=Editarea unei serii=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-editare-serie.jpg]]
