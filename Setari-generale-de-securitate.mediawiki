@@ -1,2 +1,2 @@
-Setari securitate from local
-Transformare din prezentatori in partiticipanti
+=Pastrarea accesului invitatilor dezactivat=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-dezactivare-invitati.jpg]]
