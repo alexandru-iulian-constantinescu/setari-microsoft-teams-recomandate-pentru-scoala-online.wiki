@@ -7,7 +7,7 @@
 ===[[Crearea echipelor]]===
 ===[[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Din_perspectiva_administratorului_IT]]===
 ==Securitate==
-===[[Setari securitate]]===
+===[[Setari generale de securitate]]===
 ===[[Politici de parolare]]===
 ===[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]===
 ===Pachete de politici si permisiuni===
