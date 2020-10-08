@@ -39,8 +39,9 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-8a-toate-materiile.jpg]]
 ===Vizualizare de pe canal===
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-intalniri-recurente-pe-canal.jpg]]
-=[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]=
-*Pasul recomandat elevilor
+=Pentru elevi=
+==[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]==
+==[[Permisiuni-elevi#permisiuni-referitoare-la-intalniri]]==
 =Recomandari diverse=
 *''Microsoft bug'':  Dupa ce ati programat o intalnire in calendar, apare un icon care se roteste, tipic pentru status-ul ''pending''. Se rezolva facand click in orice alt meniu ( teme/echipe) si revenire. Astfel, va face refresh ok
 *Calendarul incepe de la miezul noptii, daca nu se vad intalnirile, deruleaza in perioada orelor de lucru
