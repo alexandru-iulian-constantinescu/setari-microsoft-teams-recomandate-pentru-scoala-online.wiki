@@ -4,6 +4,8 @@
 *la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
+==pachete politici profesori==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-pachet-politici-preconfigurat-profesor-scoala-online.jpg]]
 =Variante de atribuire=
 *'''ToDo''' Microsoft recomanda politica globala default sa ramana pentru elevi, dezvolta aici
 *Our primary recommendation is that you use the Global (Org-wide default) policy definition for students instead of a policy package. This ensures that new users in your organizations always have the strictest set of policies appropriate for students. If this recommendation does not meet the needs of your institution, one of the student policy packages below may be a good alternative. https://docs.microsoft.com/en-us/MicrosoftTeams/policy-packages-edu
