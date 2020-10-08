@@ -14,7 +14,6 @@
 ====[[Setarea pachetelor de politici]]====
 ====[[Permisiuni profesori]]====
 ====[[Permisiuni elevi]]====
-
 =Pentru profesori=
 ==[[Recomandari profesori]]==
 ==[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]==
