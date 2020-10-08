@@ -1,4 +1,5 @@
 =Intalnire simpla=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-editare-intalnire.jpg]]
 =Editarea unei serii=
+*Acest pas este util pentru reprogramarea unor intalniri [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-editare-serie.jpg]]
