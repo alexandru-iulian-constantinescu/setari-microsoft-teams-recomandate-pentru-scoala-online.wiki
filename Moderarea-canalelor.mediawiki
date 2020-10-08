@@ -1,4 +1,5 @@
 =Gestionarea setarilor canalului=
+*Todo '''profesorii trebuie sa fie proprietari al echipelor sau simpli membri?'''
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-gestionare-setari-canal.jpg]]
 =Pro=
 *Din fericire, Microsoft a rezolvat eroarea  care aparea de pe telefoanele mobile, in mai 2020, in momentul in care se activa moderarea la nivel de canal. Utilizatorii de pe mobile nu puteau raspunde la postarile moderatorilor ( profesori).
