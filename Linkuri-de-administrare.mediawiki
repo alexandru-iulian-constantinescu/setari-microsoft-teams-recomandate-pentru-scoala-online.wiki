@@ -3,6 +3,7 @@
 ==https://admin.microsoft.com/==
 *Admin Center Microsoft 365
 *Managementul utilizatorilor
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-lista-utilizatori-admin-center.jpg]]
 *[[Politici de parolare]]
 ==https://admin.teams.microsoft.com/==
 *[[Home#Pachete_de_politici_si_permisiuni]]
