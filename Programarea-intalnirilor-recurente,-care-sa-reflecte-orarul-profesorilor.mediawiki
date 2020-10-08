@@ -2,19 +2,16 @@
 ==Administratorul IT==
 ==Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin==
 *ToDo '''de ce administratorul IT nu le poate programa in numele profesorilor'''
-==Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
+*Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
 ==Profesorii==
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
 **Daca se schimba o ora vineri de la 10 la 11, este prea laborios pentru adminstratorul IT sa reseteze parola pentru programare
 **De asemeneaa, profesorul ar trebui sa fie capabil sa anuleze ocurente ( fie ora nu se poate desfasura, fie vacanta)
-
-=Recomandari denumire=
-*Recomandare denumire Matematica + numele clasei ( exemplu Matematic 5B), pentru ca, in modul de vizualizare calendar, Microsoft nu afiseaza echipa+ canalul ( adica clasa) pe care are loc intalnirea
-*''Microsoft bug'':  Dupa ce ati programat o intalnire in calendar, apare un icon care se roteste, tipic pentru status-ul ''pending''. Se rezolva facand click in orice alt meniu ( teme/echipe) si revenire. Astfel, va face refresh ok
-*Calendarul incepe de la miezul noptii, daca nu se vad intalnirile, deruleaza in perioada orelor de lucru
 =Setari intalniri recurente=
 ==Pornind din calendar==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
+*Recomandare denumire intalnire '''Matematica + numele clasei''' ( exemplu ''Matematica 5B''), pentru ca, in modul de vizualizare calendar, Microsoft nu afiseaza echipa+ canalul ( adica clasa) pe care are loc intalnirea
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-crearea-intalnire-recurenta-cu-numele-canalului.jpg]]
 ==Pornind de pe un canal==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-adaugare-intalnire-recurenta-in-calendar-pornind-de-pe-canal.jpg]]
 *Teams Calendar actualizarea unei serii
@@ -44,3 +41,6 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-elev-intalniri-recurente-pe-canal.jpg]]
 =[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]=
 *Pasul recomandat elevilor
+=Recomandari diverse=
+*''Microsoft bug'':  Dupa ce ati programat o intalnire in calendar, apare un icon care se roteste, tipic pentru status-ul ''pending''. Se rezolva facand click in orice alt meniu ( teme/echipe) si revenire. Astfel, va face refresh ok
+*Calendarul incepe de la miezul noptii, daca nu se vad intalnirile, deruleaza in perioada orelor de lucru
