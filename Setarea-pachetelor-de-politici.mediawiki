@@ -9,6 +9,8 @@
 ==Atribuire pachet de politici la nivel de utilizator==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-atribuire-pachet-de-politici-la-nivel-de-utilizator.jpg]]
 ==Atribuire politica la nivel de grup==
+*''When you create a Team, a Group is created in the backend.''
+*Grupurile se pot viualiza si aici https://admin.microsoft.com/Adminportal/Home?#/groups, fiind evidentiate corespund unei echipe din Microsoft Teams fiind evidentiate. Dar, cel mai comod, este ca cream o echipa in Teams, iar grupul se va creat automat.
 *Este recomandabil sa se creeze, in prealabil, un grup "Profesori" ( acest nume este exemplificativ), in care sa fie incluse toate cadrele didactice
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-echipa-profesori-pentru-setare-politica-la-nivel-de-grup.jpg]]
 *Dezavantaj, trebuie acordata pe mai multe nivele '''Todo precizare''', politici privind intalnirile, mesagerie, etc.
