@@ -5,6 +5,8 @@
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
 ==pachete politici profesori==
+*Acest pachet este preconfigurat de Microsoft. Asta nu inseamna ca nu se poate "tuna" de catre adminstratorul IT, in functie de nevoile scolii
+**Exemplu la elevi sa permitem chat privat, pentru transmite rezultatele testului unui examen
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-pachet-politici-preconfigurat-profesor-scoala-online.jpg]]
 =Variante de atribuire=
 *'''ToDo''' Microsoft recomanda politica globala default sa ramana pentru elevi, dezvolta aici
