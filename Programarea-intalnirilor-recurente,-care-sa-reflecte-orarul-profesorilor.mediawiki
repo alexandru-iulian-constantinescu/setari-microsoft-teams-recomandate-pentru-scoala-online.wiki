@@ -25,6 +25,12 @@
 ==Din perspectiva administratorului IT==
 *In prealabil, trebuie sa parcuga pasul recomandat elevilor: [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-admin-orar-complet.jpg]]
+==Din perspectiva profesorilor==
+*Nu au nevoie de <s>[[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]</s>, deoarece chiar profesorul este organizatorul acestor intalniri, care ii apar automat in calendar
+*Clasele profesorului de matematica
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-profesor-matematica-toate-clasele.jpg]]
+*Clasele profesorului de limba romana
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-profesor-romana-toate-clasele.jpg]]
 ==Din perspectiva elevilor==
 ===Vizualizare din calendar===
 *In prealabil, trebuie setat [[Recomandari-elevi#adaugareacceptarea-intalnirilor-recurente-programate-de-profesori-in-calendarul-personal]]
