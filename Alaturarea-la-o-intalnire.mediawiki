@@ -1,5 +1,6 @@
 *Desi nu mi se pare cea mai fericita traducere a sintaxei ''oin a meeting'', aceasta este terminologia folosita de Microsoft
 =Alaturare la o intalnire via canal=
+*ToDo '''o poza si cu canalul'''
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-se-alatura-intalnirii-din-calendar-via-canal.jpg]]
 =Alaturare la o intalnire via calendar=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-se-alatura-intalnirii-din-calendar.jpg]]
