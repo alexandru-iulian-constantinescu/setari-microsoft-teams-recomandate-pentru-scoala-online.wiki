@@ -18,6 +18,8 @@
 *Our primary recommendation is that you use the Global (Org-wide default) policy definition for students instead of a policy package. This ensures that new users in your organizations always have the strictest set of policies appropriate for students. If this recommendation does not meet the needs of your institution, one of the student policy packages below may be a good alternative. https://docs.microsoft.com/en-us/MicrosoftTeams/policy-packages-edu
 ==Atribuire pachet de politici la nivel de utilizator==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-atribuire-pachet-de-politici-la-nivel-de-utilizator.jpg]]
+*'''Atribuirea la nivel de utilizator, are prioritate fata de atribuirea la nivel de grup, care la randul ei are prioritate fata de atribuirea la nivel global'''
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-atribuita-direct-utilizatorului.jpg]]
 ==Atribuire politica la nivel de grup==
 *''When you create a Team, a Group is created in the backend.''
 *Grupurile se pot viualiza si aici https://admin.microsoft.com/Adminportal/Home?#/groups, fiind evidentiate corespund unei echipe din Microsoft Teams fiind evidentiate. Dar, cel mai comod, este ca cream o echipa in Teams, iar grupul se va creat automat.
