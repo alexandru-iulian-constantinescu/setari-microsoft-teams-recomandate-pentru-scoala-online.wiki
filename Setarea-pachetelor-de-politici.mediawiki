@@ -4,6 +4,7 @@
 *la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-pachete-de-politici-presetate-de-microsoft-pentru-scoala-online.jpg]]
 ==pachete politici profesori==
 *Acest pachet este preconfigurat de Microsoft. Asta nu inseamna ca nu se poate "tuna" de catre adminstratorul IT, in functie de nevoile scolii
 **Exemplu la elevi sa permitem chat privat, pentru transmite rezultatele testului unui examen
