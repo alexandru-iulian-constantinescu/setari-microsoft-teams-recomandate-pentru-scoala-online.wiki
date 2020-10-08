@@ -1,4 +1,10 @@
 *Desi nu mi se pare cea mai fericita traducere a sintaxei ''oin a meeting'', aceasta este terminologia folosita de Microsoft
+=Fluxul normal=
+*Intalnirea ar trebui sa fie programata prealabil, vezi [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]], respectand [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
+*Elevii ar trebui cu cel putin cateva minute inaintea profesorului ( este o ocazide de socializare, fun, relaxare)
+*Elevii nu ar trebui sa aiba permisiunea de a crea intalniri (
+**Atentie la blocajul din cauza politicii prezentator doar organizatorul. Problema este ca, unii profesori, nu isi creeaza propriile intalniri, si intra in intalniri create de elevi. Paradoxal, cu setarea corecta, ei nu vor avea rolul nici macar de prezentatori. Aceasta inconsistenta se va corecta de administrator '''ToDo de corectat'''
+**Va aparea o situatie tranzitorie.
 =Alaturare la o intalnire via canal=
 *Primul pas este identificatului canalului ( de obicei, este vorba de canalul ''General'' din echipa cu numele materiei)
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-adaugare-intalnire-recurenta-in-calendar-pornind-de-pe-canal.jpg]]
