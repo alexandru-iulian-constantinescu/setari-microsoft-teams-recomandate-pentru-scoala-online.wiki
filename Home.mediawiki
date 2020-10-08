@@ -4,6 +4,7 @@
 =Pentru administratori IT=
 ==[[Linkuri de administrare]]==
 ==Ghid de bune practici==
+===[[Crearea echipelor]]===
 ===[[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Din_perspectiva_administratorului_IT]]===
 ==Securitate==
 ===[[Setari securitate]]===
