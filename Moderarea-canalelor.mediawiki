@@ -1,3 +1,5 @@
+=Gestionarea setarilor canalului=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-gestionare-setari-canal.jpg]]
 =Pro=
 *Din fericire, Microsoft a rezolvat eroarea  care aparea de pe telefoanele mobile, in mai 2020, in momentul in care se activa moderarea la nivel de canal. Utilizatorii de pe mobile nu puteau raspunde la postarile moderatorilor ( profesori).
 **Moderarea este foarte utila. Altfel, toti elevii pot incepe o conversatie si se regaseste mai greu tema profesorului printe ele. Cand avem canal moderat, doar profesorul incepe conversatia( tema), iar rezolvarile elevilor apar ca raspuns la aceasta tema. 
