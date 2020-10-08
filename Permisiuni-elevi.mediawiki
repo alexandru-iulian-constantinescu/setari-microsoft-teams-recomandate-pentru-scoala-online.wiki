@@ -1,3 +1,5 @@
+=Articole corelate=
+==[[Setarea-pachetelor-de-politici#pachete_politici_elevi]]==
 =Permisiuni referitoare la intalniri=
 *Elevii nu ar trebui sa aiba dreptul de a crea intalniri, nici macar in clasa lor si pe canalele autorizate. Acestea ar trebui postate doar de profesori. Altfel, pot aparea intalniri multiple, unii elevi vor fi intr-o intalnire, altii in alta, profesorul in alta.
 *Mai mult, elevii au permisiunea sa posteze si in alta clasa decat a lor.
