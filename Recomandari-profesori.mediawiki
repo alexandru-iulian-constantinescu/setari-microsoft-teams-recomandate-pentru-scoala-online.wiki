@@ -1,3 +1,5 @@
+=Articole corelate=
+==[[Permisiuni profesori]==
 =[[Setari generale]]=
 *Aceste [[setari generale|setari]] sunt comune administratorilor IT, profesorilor si elevilor
 =Fluxul intalnirilor online=
