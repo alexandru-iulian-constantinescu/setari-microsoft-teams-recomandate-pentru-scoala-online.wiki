@@ -1,3 +1,5 @@
 *Aceste setari sunt comune administratorilor IT, profesorilor si elevilor
-=Alegerea limbii romane=
+=Setarile la nivel de cont=
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-setari-cont.jpg]]
+==Alegerea limbii romane==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-alegere-limba-romana.jpg]]
