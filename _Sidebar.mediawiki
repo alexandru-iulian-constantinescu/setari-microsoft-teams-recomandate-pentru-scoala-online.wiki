@@ -1,24 +1,24 @@
 *[[Home]]
+*[[Setari generale]]
+*[[Recomandari administratori]]
+*[[Recomandari elevi]]
+*[[Recomandari profesori]]
 *[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator|Prevenire deturnare intalniri]]
-[[Alaturarea la o intalnire]]
-[[Editarea unei intalniri]]
-[[Crearea echipelor]]
-[[Gestionarea echipelor]]
+*[[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor|Programarea intalnirilor]]
+*[[Alaturarea la o intalnire]]
+*[[Editarea unei intalniri]]
+*[[Crearea echipelor]]
+*[[Gestionarea echipelor]]
+*[[Setarea pachetelor de politici]|Pachete de politici]
+**[[Permisiuni elevi]]
+**[[Permisiuni profesori]]
 [[Linkuri de administrare]]
 [[Loguri]]
-Managementul temelor si fisierelor
-Moderarea canalelor
-[[Ordinul Ministerului Educatiei si Cercetarii nr. 5545 2020|Ordinul Ministrului]]
-Permisiuni elevi
-Permisiuni profesori
-Politici de parolare
-Programarea intalnirilor recurente, care sa reflecte orarul profesorilor
-Recomandari administratori
-Recomandari elevi
-Recomandari profesori
-Resurse Microsoft Teams pentru educatie
-Setarea pachetelor de politici
-Setari generale
-Setari generale de securitate
-ToDo
+*[[Managementul temelor si fisierelor|Teme si fisiere]]
+*[[Moderarea canalelor]]
+*[[Politici de parolare]]
+*[[Setari generale de securitate|Setari securitate]]
+*[[ToDo]]
+*[[Resurse Microsoft Teams pentru educatie|Resurse online]]
+*[[Ordinul Ministerului Educatiei si Cercetarii nr. 5545 2020|Ordinul Ministrului]]
 *Feedback - ''iulian at constantinescu dot eu''
