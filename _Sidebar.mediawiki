@@ -1,3 +1,24 @@
 *[[Home]]
 *[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator|Prevenire deturnare intalniri]]
+[[Alaturarea la o intalnire]]
+[[Editarea unei intalniri]]
+[[Crearea echipelor]]
+[[Gestionarea echipelor]]
+[[Linkuri de administrare]]
+[[Loguri]]
+Managementul temelor si fisierelor
+Moderarea canalelor
+[[Ordinul Ministerului Educatiei si Cercetarii nr. 5545 2020|Ordinul Ministrului]]
+Permisiuni elevi
+Permisiuni profesori
+Politici de parolare
+Programarea intalnirilor recurente, care sa reflecte orarul profesorilor
+Recomandari administratori
+Recomandari elevi
+Recomandari profesori
+Resurse Microsoft Teams pentru educatie
+Setarea pachetelor de politici
+Setari generale
+Setari generale de securitate
+ToDo
 *Feedback - ''iulian at constantinescu dot eu''
