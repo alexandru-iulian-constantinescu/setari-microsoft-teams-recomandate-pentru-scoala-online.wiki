@@ -15,7 +15,7 @@
 **[[Crearea echipelor]]
 **[[Gestionarea echipelor]]
 *Politici
-**[[Setarea pachetelor de politici]|Pachete de politici]]
+**[[Setarea pachetelor de politici|Pachete de politici]]
 **[[Permisiuni elevi]]
 **[[Permisiuni profesori]]
 *Admin
