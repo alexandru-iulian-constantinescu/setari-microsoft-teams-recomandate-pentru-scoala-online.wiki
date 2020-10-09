@@ -1,4 +1,5 @@
 *Aceste setari sunt comune administratorilor IT, profesorilor si elevilor
+*Interfata web se acceseaza  la adresa https://teams.microsoft.com/
 =Setarile la nivel de cont=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-setari-cont.jpg]]
 ==Alegerea limbii romane==
