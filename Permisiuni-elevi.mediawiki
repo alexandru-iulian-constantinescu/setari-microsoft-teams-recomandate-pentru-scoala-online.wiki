@@ -8,5 +8,7 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-politici-privind-intalnirea.jpg]]
 *Ca urmare a setarii, elevul nu are permisiunea de creare intalniri
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-fara-permisiuni-creare-intalniri.jpg]]
+*'''Daca administratorul IT nu a aplicat o politica corecta de restrictionare a elevilor, profesorul nu ar trebui sa intre in intalnirile create de elevi, in care nu ar avea rolul de organizator'''. In functie de [[Setarea-pachetelor-de-politici#Setare_prezentator_doar_organizatorul_profesorul|setari]], profesorul ar putea sa nu aiba nici macar rolul de prezentator
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-profesor-nu-trebuie-sa-se-alature-la-intalnire-organizata-de-elev.jpg]] 
 =Editarea comentariilor=
 *Nici pe caiete offline nu se permite ruperea foilor, trebuie sa avem o integritate a datelor, sa se vada ce a lucrat elevul.
