@@ -3,4 +3,7 @@
 *Pentru toti utilizatorii, sunt implementate implicit https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults si este necesar sa activeze multi-factor authentication (MFA)
 **Desi ar fi un nivel bun de securitate, poate este util sa de dezactiveze pentru utilizatorii normali ( profesori/elevi) https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults#disabling-security-defaults. Dupa ce utilizatorii se familiarizeaza cu platforma, este recomandabil, pentru ca cresterea nivelului de securitate este semnificativa ''Based on our studies, your account is more than 99.9% less likely to be compromised if you use MFA.''
 ==Solicitare schimbare parola la prima logare==
+*Setarea se face de catre administratorul IT, la adresa https://admin.microsoft.com/Adminportal/Home?#/users
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-solicitare-schimbare-parola-la-prima-logare.jpg]]
+*Actualizarea la nivel de utilizator ( profesor/elev)
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-schimbare-parola-la-prima-logare.jpg]
