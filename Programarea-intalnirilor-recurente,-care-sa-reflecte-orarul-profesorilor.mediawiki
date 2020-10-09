@@ -7,6 +7,8 @@
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
 **Daca se schimba o ora vineri de la 10 la 11, este prea laborios pentru adminstratorul IT sa reseteze parola pentru programare atat de simpla. De aceea, este recomdabil ca profesorii sa isi insuseaza un know-how minimal pentru '''[[Editarea-unei-intalniri#editarea-unei-serii]]'''
 **De asemeneaa, profesorul ar trebui sa fie capabil sa anuleze ocurente ( fie ora nu se poate desfasura, fie vacanta)
+==Elevii nu ar trebui sa aiba permisiunea de a crea intalniri==
+*[[Permisiuni-elevi#permisiuni-referitoare-la-intalniri]] Chiar daca profesorii au know-how de a crea intalniri, este un elev ''mai harnic'' care creeaza o intalnire, inainte de ora programata, atrage mai multi colegi in acea intalnire. Profesorul, din comoditate, intra in acea intalnire, in care va avea rolul de simplu participant, iar prezentator-organizator va fi elevul care a initiat-o.
 =Setari intalniri recurente=
 ==Pornind din calendar==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
