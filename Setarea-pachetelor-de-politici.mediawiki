@@ -1,6 +1,9 @@
 =Administrare=
 *Se face la https://admin.teams.microsoft.com/, vezi detalii la '''[[Linkuri-de-administrare]]'''
 =Pachete politici=
+*''Recomandare'' pentru ca aplicarea unei noi policiti sa fie activa
+**fie curatati cookie-urile browserului si va relogati in aplicatie
+**fie Microsoft are o intarziere in aplicarea noii setari
 *la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
