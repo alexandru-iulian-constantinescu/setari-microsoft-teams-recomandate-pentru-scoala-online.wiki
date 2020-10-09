@@ -1,2 +1,4 @@
 =Pastrarea accesului invitatilor dezactivat=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-dezactivare-invitati.jpg]]
+==Utilizatorii anonimi nu se pot alatura unei intalniri==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-securitate-utilizatorii-anonimi-nu-se-pot-alatura-unei-intalniri.jpg]]
