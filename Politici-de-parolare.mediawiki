@@ -5,5 +5,5 @@
 ==Solicitare schimbare parola la prima logare==
 *Setarea se face de catre administratorul IT, la adresa https://admin.microsoft.com/Adminportal/Home?#/users
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-solicitare-schimbare-parola-la-prima-logare.jpg]]
-*Actualizarea la nivel de utilizator ( profesor/elev)
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-schimbare-parola-la-prima-logare.jpg]
+*'''Actualizarea la nivel de utilizator ( profesor/elev)'''
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-schimbare-parola-la-prima-logare.jpg]]
