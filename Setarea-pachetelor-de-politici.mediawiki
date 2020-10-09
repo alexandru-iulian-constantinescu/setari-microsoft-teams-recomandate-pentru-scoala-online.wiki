@@ -1,6 +1,6 @@
 =Administrare=
 *Se face la https://admin.teams.microsoft.com/, vezi detalii la '''[[Linkuri-de-administrare]]'''
-=pachete politici=
+=Pachete politici=
 *la nivel de grup, dezavantaj un profesor poate parasi grupul, nu am acelasi nivel de granularitate
 *decat sa adaug un profesor intr-un grup, mai bine aplic pachet de politici la nivelul lui. Este ca si cum il upgradez la nivel de profesor.
 **Oricum am flexibilitatea de a modifica pachetul de politici
@@ -11,8 +11,13 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-pachet-politici-preconfigurat-profesor-scoala-online.jpg]]
 ==pachete politici elevi==
 *Pachet de politici privind mesageria
-
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-priving-mesageria-elev.jpg]]
+=Setare prezentator doar organizatorul (profesorul) =
+==setare prezentator doar organizatorul la nivel de politica profesor==
+*Setarea se face in https://admin.teams.microsoft.com/dashboard, in pachetul ''Educație (profesor de școală primară utilizând învățarea la distanță)''
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-education-primaryteacher-remoteLearning.jpg]]
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
+==setare prezentator doar organizatorul la nivel de politica globala==
 =Variante de atribuire=
 ==Modificarea politicii globale implicite==
 *'''ToDo''' Microsoft recomanda politica globala default sa ramana pentru elevi, dezvolta aici
