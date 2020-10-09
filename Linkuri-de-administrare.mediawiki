@@ -5,6 +5,12 @@
 *Managementul utilizatorilor
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-lista-utilizatori-admin-center.jpg]]
 *[[Politici de parolare]]
+===atribuirea rolurilor de administrator===
+*https://docs.microsoft.com/en-us/microsoftteams/using-admin-roles
+**Using Azure Active Directory (Azure AD), you can designate administrators who need different levels of access for managing Microsoft Teams. Administrators can manage the entire Teams workload, or they can have delegated permissions for troubleshooting call quality problems or managing your organization's telephony needs.
+**Din https://admin.microsoft.com/Adminportal/Home?#/alladmincenters, goto Azure Active Directory 
+**Check assigned roles, default este GlobalAdministrator
+**Un membru normal de teams, nu are nici un perms acolo
 ==https://admin.teams.microsoft.com/==
 *[[Home#Pachete_de_politici_si_permisiuni]]
 ==https://teams.microsoft.com/==
