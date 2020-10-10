@@ -3,6 +3,8 @@
 **Se ajunge la un joc de-a soarecele si pisica ''anonima'', care implica clickuri multe ( mute/unmute/mute/unmute...) sau ( kick/rejoin/kick/rejoin...)
 *Daca profesorul utilizeaza o tabla virtuala in Teams, intervin elevi ''anonimi'', care transforma tabla intr-o opera dadaista
 *La adapostul anonimatului, au capatat tot mai mult curaj: au inceput sa compromita si pe profesori, prin oprirea microfonului, prin retrogradarea de la rolul de prezentator la participant ( avand ca efect blocarea prezentarii), mergand pana la eliminarea profesorului din intalnire!
+*Lucrurile stau chiar mai prost, in '''intalnirile in care profesorul nu este organizator''', deoarece a fi organizator este o garantie ca nu poti fi eliminat de catre elevi din intalnire!
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-profesor-nu-trebuie-sa-se-alature-la-intalnire-organizata-de-elev.jpg]]
 ==Efecte==
 *La inceput, am crezut ca este vorba de un singur "vinovat". Dar, in sistemul hibrid din scenariul galben, fenomenul persista, chiar dupa rotatia grupelor. Este un experiment social interesant: daca tot nu se poate identifica faptasul, iar eu sunt dat afara/pus pe mut, de ce sa nu fac si eu la fel? In final, de ce nu? Daca noi, adultii nu ne preocupam sa le setam un mediu sigur, ei de ce sa nu speculeze? E distractiv!
 *Avem o "vanatoare de vrajitoare" in toata regula, cu acuzatii din toate directiile, cu timp pierdut.
