@@ -1,2 +1,13 @@
 *ToDo recapitularea pasilor care sunt de facut, in mod progresiv
 *Daca nu se aplica toate politicile si se fac doar implementari partiale, apar anomalii, de exemplu [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]
+
+Pasii in setare.
+la nivel de policita globala prezentator doar organizatorul. Printr-un singur click se rezolva foarte multe probleme.
+Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
+La programare, trebuie pasul suplimentar cu optiuni!
+Daca nu, programare in numele lor, dar reprogramari nu este posibil.
+Apoi activare pachete de politici pentru profesori.
+In final, politica default sa fie copiate setarile dupa elevi la distanta, orice elev implicit. ( grija la adaugare unui nou profesor, sa ii se atribuie setul de politici).
+
+Impersonarea utilizatorilor, nu este posibila!
+Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
