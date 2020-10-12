@@ -6,15 +6,9 @@
 **Impersonarea utilizatorilor, nu este posibila.
 **'''Nu se poate schimba nici organizatorul unei intalniri ''' ''Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately''. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
 *'''Exista o varianta de compromis, pentru a depasi aceasta limitare Microsoft Teams'''
-**Inainte de a apela la aceasta varianta, este recomandabil sa se trimita profesorilor link-ul de documentatie online [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]. Chiar avand cunostinte tehnice minimale, dar suficienta bunavointa, aceastia ar putea realiza singuri aceste programari. In prealabil, este un must-have ca administratorul IT sa fi setat [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]
-**Intr-un interval orare, in care profesorul nu are ore online
-Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
-Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
-
-Daca nu, programare in numele lor, dar reprogramari nu este posibil.
-
-
-Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
+**Inainte de a se apela la aceasta varianta, este recomandabil sa se trimita profesorilor link-ul catre documentatie online [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]. Chiar avand cunostinte tehnice minimale, dar suficienta bunavointa, aceastia ar putea realiza singuri aceste programari. In prealabil, este un must-have ca administratorul IT sa fi setat [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]
+**Intr-un interval orar, in care profesorul nu are ore online, administratorul IT poate modifica parola profesorului, la https://admin.microsoft.com/Adminportal/Home?#/users (fara a i-o comunica, in aceasta faza), se logheza pe contul profesorului, seteaza in numele lui, ca organizator, intalnirile recurente. In principiu, ar trebui sa dureze maxim 30 de minute pentru fiecare profesor ( toate clasele/canelele). 
+**Dupa ce a efectuat programarile pentru un profesor, administratorul IT va seta o parola temporara, pe care i-o va comunica profesorului printr-un mijloc electronic ( Mail/WhatsApp).'''Important''': Din motive de securitate, va bifa [[Politici-de-parolare#solicitare-schimbare-parola-la-prima-logare|schimbarea parolei la prima logare]]. A nu se confunda, acest lucru se poate solicita de ori cate ori este necesar, pe contul unui utilizator, prima logare se intelege ''prima logare dupa ce bifez aceasta optiune''
 *'''Realizez ca nu este usor pentru administratorii IT sa apeleze la acest compromis, dar este singura varianta pentru a preveni [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]], fiind o etapa esentiala, fara de care nu se poate implementa complet [[Recomandari-administratori#Pasii_de_urmat]]'''
 ==De catre profesori==
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
