@@ -2,6 +2,8 @@
 ==Primul pas [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
+*'''Acest pas este esential, cel mai simplu de aplicat si fara perturbari desfasurarii orelor online,  avand ca efect benefic imediat mitigarea in mare proportie a problemei [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
+*Aceasta setare este necesara, dar departe de a fi suficienta
 
 *Daca nu se aplica toate politicile si se fac doar implementari partiale, apar anomalii, de exemplu [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]
 
