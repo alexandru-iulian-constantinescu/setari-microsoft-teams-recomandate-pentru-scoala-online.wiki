@@ -24,7 +24,8 @@
 =Solutii=
 ==Varianta ideala la nivel de adminstrator IT al institutiei de invatamant==
 *'''[[Setarea-pachetelor-de-politici#Setare_prezentator_doar_organizatorul_profesorul]]'''
-**Desi tendinta ar fi de implementare prudenta, doar [[Setarea-pachetelor-de-politici#setare_prezentator_doar_organizatorul_la_nivel_de_politica_profesor]], ideal ar fi [[Setarea-pachetelor-de-politici#setare_prezentator_doar_organizatorul_la_nivel_de_politica_globala]]. Vezi argumentatia si cronologia implementarii de la [[Recomandari-administratori#Pasii_de_urmat]]
+**Desi tendinta ar fi de implementare prudenta, doar [[Setarea-pachetelor-de-politici#setare_prezentator_doar_organizatorul_la_nivel_de_politica_profesor]], ideal ar fi [[Setarea-pachetelor-de-politici#setare_prezentator_doar_organizatorul_la_nivel_de_politica_globala]]. 
+**Vezi si argumentatia plus cronologia implementarii de la [[Recomandari-administratori#Pasii_de_urmat]]
 ==Varianta suboptimala la nivelul profesorului==
 *Daca nu seteaza administratorul IT, profesorul trebuie sa editeze optiunile de fiecare data. Este consumator de timp. Cadrul didactic este recomnadat sa cunoasca faptul ca exista o varianta mai optimizat, global la nivel de organizatie.
 *Ca sa nu repete operatiunea saptamanal, recomand [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
