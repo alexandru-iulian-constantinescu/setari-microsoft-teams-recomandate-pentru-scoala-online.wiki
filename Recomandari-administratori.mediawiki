@@ -1,4 +1,4 @@
-=Pasii recomandati=
+=Pasii de urmat=
 ==Primul pas [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
