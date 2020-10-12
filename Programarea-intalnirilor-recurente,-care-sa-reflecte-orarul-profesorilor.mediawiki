@@ -3,6 +3,9 @@
 *Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin
 *ToDo '''de ce administratorul IT nu le poate programa in numele profesorilor'''
 *Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
+Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
+
+Daca nu, programare in numele lor, dar reprogramari nu este posibil.
 ==De catre profesori==
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
 **De exemplu, daca se schimba o ora vineri de la 10 la 11, este prea laborios pentru adminstratorul IT sa reseteze parola pentru programare atat de simpla. De aceea, este recomdabil ca profesorii sa isi insuseaza un know-how minimal pentru '''[[Editarea-unei-intalniri#editarea-unei-serii]]'''
