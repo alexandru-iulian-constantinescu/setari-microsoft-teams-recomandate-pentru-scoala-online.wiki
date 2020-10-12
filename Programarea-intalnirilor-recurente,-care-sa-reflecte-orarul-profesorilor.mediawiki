@@ -5,8 +5,10 @@
 ***Aceste comentarii sunt foarte actuale, octombrie 2020, data la care este realizata si prezenta documentatie.
 **Impersonarea utilizatorilor, nu este posibila.
 **'''Nu se poate schimba nici organizatorul unei intalniri ''' ''Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately''. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
-
-*Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
+*'''Exista o varianta de compromis, pentru a depasi aceasta limitare Microsoft Teams'''
+**Inainte de a apela la aceasta varianta, este recomandabil sa se trimita profesorilor link-ul de documentatie online [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]. Chiar avand cunostinte tehnice minimale, dar suficienta bunavointa, aceastia ar putea realiza singuri aceste programari. In prealabil, este un must-have ca administratorul IT sa fi setat [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]
+**Intr-un interval orare, in care profesorul nu are ore online
+Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
 Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
 
 Daca nu, programare in numele lor, dar reprogramari nu este posibil.
