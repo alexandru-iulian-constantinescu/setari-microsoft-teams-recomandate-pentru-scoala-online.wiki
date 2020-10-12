@@ -1,9 +1,9 @@
-=Cine va programa intalnirile recurente?=
-==Administratorul IT==
-==Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin==
+=De catre cine vor fi programate intalnirile recurente?=
+==De catre administratorul IT==
+*Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin
 *ToDo '''de ce administratorul IT nu le poate programa in numele profesorilor'''
 *Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
-==Profesorii==
+==De catre profesori==
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
 **De exemplu, daca se schimba o ora vineri de la 10 la 11, este prea laborios pentru adminstratorul IT sa reseteze parola pentru programare atat de simpla. De aceea, este recomdabil ca profesorii sa isi insuseaza un know-how minimal pentru '''[[Editarea-unei-intalniri#editarea-unei-serii]]'''
 **De asemeneaa, profesorul ar trebui sa fie capabil sa anuleze ocurente ( fie ora nu se poate desfasura, fie vacanta)
