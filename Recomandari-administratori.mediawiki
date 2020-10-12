@@ -2,7 +2,7 @@
 ==Primul pas [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
-*'''Acest pas este esential, cel mai simplu de aplicat si fara perturbari desfasurarii orelor online,  avand ca efect benefic imediat mitigarea in mare proportie a problemei [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
+*'''Acest pas este esential, cel mai simplu de aplicat si fara perturbari desfasurarii orelor online,  avand ca efect benefic imediat mitigarea in mare proportie a problemei [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]'''. Printr-un singur click se rezolva foarte multe probleme.
 *Daca adminstratorul IT nu aplica aceasta setare, profesorii au de setat manual, in mod redundant si inutil, la fiecare intalnire '''[[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator#Optiuni privind intalnirea|Optiunile privind intalnirea]]'''
 *Aceasta setare este necesara, dar departe de a fi suficienta
 **Daca profesorul a programat intalnirea, el este si organizator, iar toti elevii sunt simpli participanti. Problema apare in momentul in care un elev programeaza intalnirea. Atunci, el este organizatorul si singurul prezentator. Ar trebui sa il faca prezentator si pe profesor, de fiecare data, la fiecare intalnire, dupa bunul lui plac. '''Realizati cand de absurd si aleator este sa ne bazam o politica de securitate a unei institutii de invatamant pe diversii elevi care iau initiativa de a crea intalniri?'''.  In schimb, poate prefera sa nu il faca prezentator pe profesor, ci sa ii faca prezentatori pe "prietenii" lor, revenind la [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator#Prezentarea problemei|problema deturnarii intalnirilor]]
@@ -14,21 +14,6 @@
 ==Pasul al treilea [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]==
 *Implementarea efectiva sa face astfel [[Permisiuni-elevi#permisiuni-referitoare-la-intalniri]]
 *Daca nu se aplica toate politicile si se fac doar implementari partiale, apar anomalii, de exemplu [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]
-
-Pasii in setare.
-la nivel de policita globala prezentator doar organizatorul. Printr-un singur click se rezolva foarte multe probleme.
-Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
-La programare, trebuie pasul suplimentar cu optiuni!
-Daca nu, programare in numele lor, dar reprogramari nu este posibil.
 Apoi activare pachete de politici pentru profesori.
 In final, politica default sa fie copiate setarile dupa elevi la distanta, orice elev implicit. ( grija la adaugare unui nou profesor, sa ii se atribuie setul de politici).
 
-Impersonarea utilizatorilor, nu este posibila!
-Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
-
-Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
-
-"This is hugely important in an educational institution to allow administrative staff to book meetings on behalf of presenters and teachers.  https://microsoftteams.uservoice.com/forums/555103-public/suggestions/37849081-set-the-meeting-organizer-in-microsoft-teams
-
-With all due respect, I really cannot comprehend how this is not seen as a critical error in design. We have run into several scenarios that make the use of Teams meetings impractical due to this. Please resolve ASAP.
-Multe chiar in octombrie 2020
