@@ -11,3 +11,5 @@ In final, politica default sa fie copiate setarile dupa elevi la distanta, orice
 
 Impersonarea utilizatorilor, nu este posibila!
 Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
+
+Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
