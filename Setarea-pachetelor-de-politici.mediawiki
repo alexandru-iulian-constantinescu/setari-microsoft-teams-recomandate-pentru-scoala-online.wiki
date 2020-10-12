@@ -26,8 +26,22 @@
 =Variante de atribuire=
 ==Modificarea politicii globale implicite==
 *'''Our primary recommendation is that you use the Global (Org-wide default) policy definition for students instead of a policy package. This ensures that new users in your organizations always have the strictest set of policies appropriate for students. If this recommendation does not meet the needs of your institution, one of the student policy packages below may be a good alternative.''' https://docs.microsoft.com/en-us/MicrosoftTeams/policy-packages-edu
-*Politica globala privind intalnirile
+*
+Politică privind mesageria
+Education_PrimaryStudent_RemoteLearning
+Politică privind întâlnirile
+Education_PrimaryStudent_RemoteLearning
+Politică privind configurarea aplicației
+Education_PrimaryStudent_RemoteLearning
+Politică de apelare
+Education_PrimaryStudent_RemoteLearning
+Politică privind evenimentele în direct
+Education_PrimaryStudent_RemoteLearning
+*Exemplu: Politica globala privind intalnirile
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
+*'''Atentie'''. Aceste setari nu trebuie absolutizate, ci adaptate la fiecare institutie de invatamant, in parte
+**De exemplu, desi Microsoft recomanda dezactivarea chatului privat, cred ca acest lucru ar fi util, in momentul in care elevii trebuie sa transmita catre profesor, rezultatul unui test online, in direct. In caz contrar, postarea pe canalul intregii clasei, ar duce la vizualizarea prematura a solutiilor de rezolvare a testului de catre elevii care inca nu l-au terminat [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-priving-mesageria-elev.jpg]]
+
 ==Atribuire pachet de politici la nivel de utilizator==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-atribuire-pachet-de-politici-la-nivel-de-utilizator.jpg]]
 ==Atribuire politica la nivel de grup==
