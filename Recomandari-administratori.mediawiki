@@ -1,5 +1,5 @@
 =Pasii de urmat=
-==Primul pas Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala==
+==Primul pas: Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala==
 *'''Link-ul de implementare [[Setarea-pachetelor-de-politici#setare-prezentator-doar-organizatorul-la-nivel-de-politica-globala]]'''
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
@@ -11,10 +11,10 @@
 ***fie un elev este prea zelos, programeaza el din timp si profesorul, din comoditate, daca deja s-au strans elevi in acea intalnire, prefer sa intre si el.
 ***fie profesorul nu are know-how-ul de baza de a crea intalniri ( spontane sau in calendar). 
 **Solutia ar fi [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]. Totusi, veti vedea de ce nu o putem aplica imediat, ci doar la pasul 3, trecand in prealabil prin pasul 2.
-==Pasul al doilea  Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#De_catre_administratorul_IT==
+==Pasul al doilea:  Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#De_catre_administratorul_IT==
 *In acest articol '''[[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#De_catre_administratorul_IT]]''', sunt explicate pe larg motivele de ce setarea recurente initiala ar trebui facuta de catre administratorul IT, nu de catre profesor.
 *Totusi, daca se sare acest pas si trecem direct la [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]], vom avea cateva sincope in cazurile in care profesorii nu stiu sa isi creeze singuri intalniri ( in calendar sau spontane), iar nici elevii nu vor avea dreptul de a le crea. 
-==Pasul al treilea Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri==
+==Pasul al treilea: Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri==
 *Implementarea efectiva pentru [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]= sa face astfel '''[[Permisiuni-elevi#permisiuni-referitoare-la-intalniri]], mai precis pentru toate politicile conform instructiunilor de aici [[Setarea-pachetelor-de-politici#Modificarea_politicii_globale_implicite]]'''
 **In schimb '''este ESENTIAL sa se aplice IN PREALABIL [[Setarea-pachetelor-de-politici#Atribuire_pachet_de_politici_la_nivel_de_utilizator]] pentru profesori''', cu pachetul ''Educație (profesor de școală primară utilizând învățarea la distanță)'', altfel '''si profesorii vor fi [[Permisiuni-elevi#Permisiuni_referitoare_la_intalniri|restrictionati ca si elevii]], nimeni nemaiputand sa creeze intalniri!!!'''
 *Daca administratorul IT a creat intalnirile recurente in numele profesorului, elevii "prea zelosi", care creau anterior intalniri in numele profesorilor, vor vedea ca acum ca nu mai au permisiunea, si nu au decat sa se alature celorlalti elevi, in intalnirile programate in calendar, care se regasesc si pe canal.
