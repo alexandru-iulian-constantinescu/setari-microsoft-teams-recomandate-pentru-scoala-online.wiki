@@ -1,11 +1,20 @@
 =De catre cine vor fi programate intalnirile recurente?=
 ==De catre administratorul IT==
-*Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin
-*ToDo '''de ce administratorul IT nu le poate programa in numele profesorilor'''
+*'''Exista o limitare/greseala de design in Microsoft Teams, astfel incat Administratorul IT nu le poate programa in numele profesorilor, de pe contul de admin'''
+**''This is hugely important in an educational institution to allow administrative staff to book meetings on behalf of presenters and teachers.''  https://microsoftteams.uservoice.com/forums/555103-public/suggestions/37849081-set-the-meeting-organizer-in-microsoft-teams.  With all due respect, I really cannot comprehend how this is not seen as a critical error in design. We have run into several scenarios that make the use of Teams meetings impractical due to this. Please resolve ASAP.
+***Aceste comentarii sunt foarte actuale, octombrie 2020, data la care este realizata si prezenta documentatie.
+**Impersonarea utilizatorilor, nu este posibila!
+**'''Nu se poate schimba nici organizatorul unei intalniri ''' ''Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately''. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
+
 *Administratorul IT poate seta o parola temporara pentru profesor, se logheaz
 Apoi programarea tuturor intalnirilor ( prima data se trimite documentatia online profesorilor, mizand pe faptul ca vor programa singuri).
 
 Daca nu, programare in numele lor, dar reprogramari nu este posibil.
+
+
+Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
+
+
 ==De catre profesori==
 *Exista un nivel diferit de expertiza tehnica in online, pentru profesori. Totusi, ar trebui sa stie sa isi editeze intalnirile recurente.
 **De exemplu, daca se schimba o ora vineri de la 10 la 11, este prea laborios pentru adminstratorul IT sa reseteze parola pentru programare atat de simpla. De aceea, este recomdabil ca profesorii sa isi insuseaza un know-how minimal pentru '''[[Editarea-unei-intalniri#editarea-unei-serii]]'''
