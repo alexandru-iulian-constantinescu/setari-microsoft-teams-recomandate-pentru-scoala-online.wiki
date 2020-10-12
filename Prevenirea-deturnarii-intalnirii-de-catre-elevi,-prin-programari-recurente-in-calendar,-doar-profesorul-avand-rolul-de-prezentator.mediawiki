@@ -40,11 +40,13 @@
 **Citam din https://support.microsoft.com/ro-ro/office/roluri-%C3%AEntr-o-%C3%AEnt%C3%A2lnire-teams-c16fa7d0-1666-4dde-8686-0a0bfe16e019
 ''Va trebui să trimiteți invitația la întâlnire înainte de a putea atribui roluri. După ce ați făcut acest lucru, accesați Planificarea unui buton întâlnire de Calendar , faceți clic pe întâlnirea pe care tocmai ați creat-o și selectați Opțiuni de întâlnire. Aceasta vă va duce la o pagină web, unde veți vedea câteva opțiuni sub cine poate prezenta'' 
 ==Varianta nerecomandabila, sisifica, de transformare manuala a fiecarui prezentator in simplu participant==
-*Transformarea fiecarui utilizator prezenta in intalnire,  din prezentator, in simplu participanti, este o munca sisifica, repetabila la fiecare intalnire, care se poate evita cu solutiile elegante de mai sus 
+*Transformarea fiecarui utilizator prezent in intalnire,  din prezentator, in simplu participanti, este o munca sisifica, repetabila la fiecare intalnire, care se poate evita cu solutiile elegante de mai sus 
+**Cele doua printscreen-uri sunt exemplificative pentru un participant, operatiunile trebuie repetate pentru toti utilizatorii prezenti intr-o intalnire.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-profesor-transforma-din-prezentator-in-participant-primul-pas.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-profesor-transforma-din-prezentator-in-participant-al-doilea-pas.jpg]]
-
-=Identificare vinovatului a la Agatha Cristie=
+*Daca nu s-au facut de catre administratorul IT setarile [[Setarea-pachetelor-de-politici#Setare_prezentator_doar_organizatorul_profesorul]], toti utilizatorii unui intalnirii au rolul de prezentatori, deci nici macar profesorul nu este in ''pole position''
+*Caracterul ''sisific'' nu rezulta doar din repetarea operatiunilor la fiecare intalnire, ci si din posibilitatea ca profesorul, dupa ce a transformat primii X elevi din prezentator in simpli participanti, sa fie transformat, la randul sau, in simplu participant, de catre un elev pe care nu a apucat sa il ''transforme'' ( first come/first served)!
+=Identificare vinovatului à  la Agatha Cristie=
 =Modalitati de deturnare=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
 *Daca s-a creat evenimentul recurent in Aplicatia Microsoft Teams Windows ( desktop/laptop), optiunile privind editarea evenimentului se deschid separat intr-un browser web ( in care trebuie sa fiti deja logat).
