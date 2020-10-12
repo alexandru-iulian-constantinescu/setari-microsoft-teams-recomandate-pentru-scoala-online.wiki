@@ -9,7 +9,7 @@
 **Acest lucru se intampla, din pacate, destul de des: 
 ***fie un elev este prea zelos, programeaza el din timp si profesorul, din comoditate, daca deja s-au strans elevi in acea intalnire, prefer sa intre si el.
 ***fie profesorul nu are know-how-ul de baza de a crea intalniri ( spontane sau in calendar). 
-*De aceea este necesar sa se treaca la pasul 2
+**Solutia ar fi [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]. Totusi, veti vedea de ce nu o putem aplica imediat, ci doar la pasul 3, trecand in prealabil prin pasul 2.
 
 
 *Daca nu se aplica toate politicile si se fac doar implementari partiale, apar anomalii, de exemplu [[Programarea-intalnirilor-recurente,-care-sa-reflecte-orarul-profesorilor#Elevii_nu_ar_trebui_sa_aiba_permisiunea_de_a_crea_intalniri]]
