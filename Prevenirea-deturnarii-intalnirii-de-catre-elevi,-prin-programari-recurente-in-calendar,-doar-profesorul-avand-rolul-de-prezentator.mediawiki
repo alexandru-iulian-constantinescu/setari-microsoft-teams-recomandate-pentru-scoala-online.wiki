@@ -46,6 +46,7 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-profesor-transforma-din-prezentator-in-participant-al-doilea-pas.jpg]]
 *Daca nu s-au facut de catre administratorul IT setarile [[Setarea-pachetelor-de-politici#Setare_prezentator_doar_organizatorul_profesorul]], toti utilizatorii unui intalnirii au rolul de prezentatori, deci nici macar profesorul nu este in ''pole position''
 *Caracterul ''sisific'' nu rezulta doar din repetarea operatiunilor la fiecare intalnire, ci si din posibilitatea ca profesorul, dupa ce a transformat primii X elevi din prezentator in simpli participanti, sa fie transformat, la randul sau, in simplu participant, de catre un elev pe care nu a apucat sa il ''transforme'' ( first come/first served)!
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-transforma-profesorul-in-participant.jpg]]
 =Identificare vinovatului à  la Agatha Cristie=
 =Modalitati de deturnare=
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
