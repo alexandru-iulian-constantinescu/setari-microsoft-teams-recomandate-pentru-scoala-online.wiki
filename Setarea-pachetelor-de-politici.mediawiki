@@ -35,8 +35,7 @@
 **Politica privind configurarea aplicației
 **Politica de apelare
 **Politica privind evenimentele în direct
-[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
-*Exemplu: Politica globala privind intalnirile
+*Exemplu: Vom modifica '''Politica globala privind intalnirile, dupa setarile politicii privind intalnirile pentru ''Educatie (elev de scoala primara utilizand invatarea la distanta)''
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 *'''Atentie'''. Aceste setari nu trebuie absolutizate, ci adaptate la fiecare institutie de invatamant, in parte
 **De exemplu, desi Microsoft recomanda dezactivarea chatului privat, cred ca acest lucru ar fi util sa  fie pastrat, in momentul in care elevii trebuie sa transmita catre profesor, rezultatul unui test online, in direct. In caz contrar, postarea pe canalul intregii clasei, ar duce la vizualizarea prematura a solutiilor de rezolvare a testului de catre elevii care inca nu l-au terminat [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-permisiuni-priving-mesageria-elev.jpg]]
