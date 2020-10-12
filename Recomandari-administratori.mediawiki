@@ -13,3 +13,5 @@ Impersonarea utilizatorilor, nu este posibila!
 Workaround, setarea o parola temporara, setarea in numele profesorului. Dupa ce se programeaza de catre admin ( pe contul profesorului), i se schimba parola, se trimite profesorului si se solicita schimbarea ei la prima logare
 
 Can I change the organizer once the meeting has been scheduled?  No you can not, unfortunately. https://myteamsday.com/2019/12/03/teams-meetings-organizers-presenters-and-attendees/
+
+"This is hugely important in an educational institution to allow administrative staff to book meetings on behalf of presenters and teachers.  https://microsoftteams.uservoice.com/forums/555103-public/suggestions/37849081-set-the-meeting-organizer-in-microsoft-teams
