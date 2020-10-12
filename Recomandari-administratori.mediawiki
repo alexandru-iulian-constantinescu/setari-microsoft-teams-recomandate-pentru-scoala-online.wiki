@@ -21,6 +21,4 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-fara-permisiuni-creare-intalniri.jpg]]
 *In practica, elevii intra din timp in astfel de intalniri, sa mai socializeze. Profesorul, chiar cu un know-how tehnic mai limitat, care anterior "ateriza" in intalnirile elevilor, va intra acum intr-o intalnire corecta, programata anterior recurent in calendar, el fiind organizator si singurul prezentator. 
 *Daca nu se aplica toate politicile si se fac doar implementari partiale, apar anomalii
-Apoi activare pachete de politici pentru profesori.
-In final, politica default sa fie copiate setarile dupa elevi la distanta, orice elev implicit. ( grija la adaugare unui nou profesor, sa ii se atribuie setul de politici).
 
