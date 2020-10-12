@@ -25,8 +25,7 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
 =Variante de atribuire=
 ==Modificarea politicii globale implicite==
-*'''ToDo''' Microsoft recomanda politica globala default sa ramana pentru elevi, dezvolta aici
-*Our primary recommendation is that you use the Global (Org-wide default) policy definition for students instead of a policy package. This ensures that new users in your organizations always have the strictest set of policies appropriate for students. If this recommendation does not meet the needs of your institution, one of the student policy packages below may be a good alternative. https://docs.microsoft.com/en-us/MicrosoftTeams/policy-packages-edu
+*'''Our primary recommendation is that you use the Global (Org-wide default) policy definition for students instead of a policy package. This ensures that new users in your organizations always have the strictest set of policies appropriate for students. If this recommendation does not meet the needs of your institution, one of the student policy packages below may be a good alternative.''' https://docs.microsoft.com/en-us/MicrosoftTeams/policy-packages-edu
 *Politica globala privind intalnirile
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 ==Atribuire pachet de politici la nivel de utilizator==
