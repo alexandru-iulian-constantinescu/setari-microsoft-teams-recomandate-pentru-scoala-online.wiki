@@ -21,6 +21,8 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-education-primaryteacher-remoteLearning.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
 ==setare prezentator doar organizatorul la nivel de politica globala==
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
 =Variante de atribuire=
 ==Modificarea politicii globale implicite==
 *'''ToDo''' Microsoft recomanda politica globala default sa ramana pentru elevi, dezvolta aici
