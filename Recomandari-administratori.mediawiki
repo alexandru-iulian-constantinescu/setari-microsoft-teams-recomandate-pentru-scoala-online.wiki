@@ -3,8 +3,12 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-prezentator-doar-profesorul.jpg]]
 *'''Acest pas este esential, cel mai simplu de aplicat si fara perturbari desfasurarii orelor online,  avand ca efect benefic imediat mitigarea in mare proportie a problemei [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator]]
-*Aceasta setare este necesara, dar departe de a fi suficienta
 *Daca adminstratorul IT nu aplica aceasta setare, profesorii au de setat manual, in mod redundant si inutil, la fiecare intalnire [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator#Optiuni privind intalnirea]]
+*Aceasta setare este necesara, dar departe de a fi suficienta
+**Daca profesorul a programat intalnirea, el este si organizator, iar toti elevii sunt simpli participanti. Problema apare in momentul in care un elev programeaza intalnirea. Atunci, el este organizatorul si singurul prezentator. Ar trebui sa il faca prezentator si pe profesor, sa isi face prezentatori pe "prietenii" lor si revenim la [[Prevenirea deturnarii intalnirii de catre elevi, prin programari recurente in calendar, doar profesorul avand rolul de prezentator#Prezentarea problemei|problema deturnarii intalnirilor]]
+**Acest lucru se intampla, din pacate, destul de des: 
+***fie un elev este prea zelos, programeaza el din timp si profesorul, din comoditate, daca deja s-au strans elevi in acea intalnire, prefer sa intre si el.
+***fie profesorul nu are know-how-ul de baza de a crea intalniri ( spontane sau in calendar). 
 *De aceea este necesar sa se treaca la pasul 2
 
 
