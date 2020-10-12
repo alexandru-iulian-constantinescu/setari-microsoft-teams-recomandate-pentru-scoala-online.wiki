@@ -1,5 +1,7 @@
 =Administrare=
 *Se face la https://admin.teams.microsoft.com/, vezi detalii la '''[[Linkuri-de-administrare]]'''
+=[[Recomandari-administratori#Pasii_de_urmat]]=
+*'''Important''': Cronologia implementarii
 =Pachete politici=
 *''Recomandare'' pentru ca aplicarea unei noi policiti sa fie activa
 **fie curatati cookie-urile browserului si va relogati in aplicatie
