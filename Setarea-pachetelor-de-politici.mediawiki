@@ -35,8 +35,12 @@
 **Politica privind configurarea aplicației
 **Politica de apelare
 **Politica privind evenimentele în direct
-*Exemplu: Vom modifica '''Politica globala privind intalnirile, dupa setarile politicii privind intalnirile pentru ''Educatie (elev de scoala primara utilizand invatarea la distanta)''
+*Exemplu: Vom modifica '''Politica globala privind intalnirile'''...
+
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-politica-globala-privind-intalnirile.jpg]]
+
+,...''' dupa setarile politicii privind intalnirile pentru''' ''Educatie (elev de scoala primara utilizand invatarea la distanta)''
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-elev-politici-privind-intalnirea.jpg]]
 *'''Avantajul major este ca nu mai trebuie sa aplicam la fiecare elev in parte [[Setarea-pachetelor-de-politici#Atribuire_pachet_de_politici_la_nivel_de_utilizator]], nici sa introducem, in mod nenatural, toti elevii intr-un grup, pentru a le aplica o politica [[Setarea-pachetelor-de-politici#Atribuire_politica_la_nivel_de_grup]]'''. Politica globala li se va aplica tututor elevilor, chiar utilizatorilor noi
 **In schimb '''este ESENTIAL sa se aplice [[Setarea-pachetelor-de-politici#Atribuire_pachet_de_politici_la_nivel_de_utilizator]] pentru profesori''', cu pachetul ''Educație (profesor de școală primară utilizând învățarea la distanță)'', altfel si profesorii vor fi [[Permisiuni-elevi#Permisiuni_referitoare_la_intalniri|restrictionati ca si elevii]], nimeni nemaiputand sa creeze intalniri!!!
 *'''Atentie'''. Aceste setari nu trebuie absolutizate, ci adaptate la fiecare institutie de invatamant, in parte
