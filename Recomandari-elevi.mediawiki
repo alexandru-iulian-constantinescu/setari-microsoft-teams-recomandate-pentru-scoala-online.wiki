@@ -4,6 +4,7 @@
 *Aceste [[setari generale|setari]] sunt comune administratorilor IT, profesorilor si elevilor
 =Setari specifice=
 *Probabil, deja elevii stiu deja sa isi treaca ecranul full, foarte util pentru vizibilitate mai buna a prezentarilor
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-activare-ecran-complet.jpg]]
 =Adaugare/Acceptarea intalnirilor recurente, programate de profesori, in calendarul personal=
 *Este vorba de intalnirile programate conform recomandarilor [[Programarea intalnirilor recurente, care sa reflecte orarul profesorilor]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-calendar-acceptare-intalnire-recurenta.jpg]]
