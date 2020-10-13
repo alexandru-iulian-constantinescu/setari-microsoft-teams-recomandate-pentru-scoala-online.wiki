@@ -6,8 +6,10 @@
 =Pro=
 *Din fericire, Microsoft a rezolvat eroarea  care aparea de pe telefoanele mobile, in mai 2020, in momentul in care se activa moderarea la nivel de canal. Utilizatorii de pe mobile nu puteau raspunde la postarile moderatorilor ( profesori).
 **Moderarea este foarte utila. Altfel, toti elevii pot incepe o conversatie si se regaseste mai greu tema profesorului printe ele. Cand avem canal moderat, doar profesorul incepe conversatia( tema), iar rezolvarile elevilor apar ca raspuns la aceasta tema. 
-*In plus, recomand atasarea fisierelor, chiar la tema. Este mai intuitiv pentru elevi, le vad contextual, la tema. 
+*In plus, recomand atasarea fisierelor, chiar la tema. Este mai intuitiv pentru elevi, le vad contextual, la tema.
+**Chiar daca ar dori sa deschida o conversatie noua pe canal, elevilor nu le este permis si, in mod natural, vor raspunde la tema postata pe canal de catre profesor 
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-canal-doar-moderatorii-pot-posta.jpg]]
+*'''Raspunsurile sunt grupate si se pot extinde la click, folosind tiparul posturilor FaceBook, ceea ce imbunatateste masiv lizibilitatea'''. Elevii pot urmari temele, de la o sesiune la alta, putand face click pentru a vizualiza raspunsurile colegilor, in modul extins.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-raspunsuri-canal-moderat-restranse.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-raspunsuri-canal-moderat-extinse.jpg]]
 *In plus, aplicatia Teams este smart, si le afiseaza oricum in sectiunea fisiere. 
