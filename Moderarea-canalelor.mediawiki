@@ -12,7 +12,8 @@
 *'''Raspunsurile sunt grupate si se pot extinde la click, folosind tiparul posturilor FaceBook, ceea ce imbunatateste masiv lizibilitatea'''. Elevii pot urmari temele, de la o sesiune la alta, putand face click pentru a vizualiza raspunsurile colegilor, in modul extins.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-raspunsuri-canal-moderat-restranse.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-raspunsuri-canal-moderat-extinse.jpg]]
-*In plus, aplicatia Teams este smart, si le afiseaza oricum in sectiunea fisiere. 
+*In plus, aplicatia Teams este smart, si le afiseaza oricum in sectiunea fisiere.
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-fisier-atasate-la-conversatii-pe-canal-apar-in-sectiunea-fisiere.jpg]] 
 =Contra=
 *Varianta contra este '''ALEGEREA NOASTRA''', cea mai eficienta solutie fiind [[Managementul-temelor-si-fisierelor#Managementul_temelor_in_canalul_general]], in ciuda limitarilor [[Managementul-temelor-si-fisierelor#Regasirea_dificila_a_temelor_profesorului_din_cauza_inflatiei_de_raspunsuri_ale_elevilor_postate_la_acelasi_nivel_de_organizare|Regasirea_dificila_a_temelor_profesorului_din_cauza_inflatiei_de_raspunsuri_ale_elevilor_postate_la_acelasi_nivel_de_organizare]]
 *Desi profesorii ar trebui sa atribuie temele [[Managementul temelor si fisierelor|decat prin platforma Teams]], in cazul in care profesorul a stabilit tema doar verbal, in timpul intalnirii, sau pe alt canal ( grupl WhatsApp), atunci elevii nu ar putea sa posteze rezultatele intr-un canal moderat, ca raspuns la tema profesorului.
