@@ -1,1 +1,2 @@
-*Flux teme doar in teams, nu via WhatsApp
+=Recomandari generale=
+*Fluxul temelor si fisierelor ar trebui sa ramana doar in Microsoft Teams, nu via WhatsApp, mail sau alte canale online. Este mai comod si util atat pentru elevi, cat si profesori care le corecteaza
