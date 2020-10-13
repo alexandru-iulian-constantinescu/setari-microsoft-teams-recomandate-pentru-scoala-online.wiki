@@ -17,6 +17,7 @@
 *Este varianta ideala si cea mai naturala, in sensul ca profesorul va deveni si organizatorul intalnirii, pentru echipa(clasa) lui. Totusi, in practica, multi profesori nu au acest know-how-ul tehnic ( poate nici nu ar trebui sa il aiba, doar au specializari diferite, nu informatica!). De aceea, este util intalnirile recurente care reflecta orarul sa fie setat initial de catre administratorul IT, ulterior profesorii efectuand modificari minore. 
 ==Elevii nu ar trebui sa aiba permisiunea de a crea intalniri==
 *[[Permisiuni-elevi#permisiuni-referitoare-la-intalniri]] Chiar daca profesorii au know-how de a crea intalniri, este un elev ''mai harnic'' care creeaza o intalnire, inainte de ora programata, atrage mai multi colegi in acea intalnire. Profesorul, din comoditate, intra in acea intalnire, in care va avea rolul de simplu participant, iar prezentator-organizator va fi elevul care a initiat-o.
+**Apare o lupta intre elevi, pentru suprematia de a fi organizatorul unei intalniri. Sunt elevi care au o preocuparea constanta de a crea intalniri, cat mai devreme, pentru a atrage alti elevi si acorda si revoca preferential rolul de participant. Li se par seducatoare aceasta drepturi "ad-hoc de administratori"
 =Setari intalniri recurente=
 ==Pornind din calendar==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-creare-intalnire-recurenta.jpg]]
