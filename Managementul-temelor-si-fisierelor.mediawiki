@@ -9,3 +9,4 @@
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-teme-profesor-elevi.jpg]]
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-teme-elevi.jpg]]
 *In sectiunea fisiere, este cu atat mai dificil
+===O rezolvare a acestei probleme ar fi [[Moderarea-canalelor#Pro]], dar apar alte efecte secuncare, ramanand preferabil [[Moderarea-canalelor#Contra]]===
