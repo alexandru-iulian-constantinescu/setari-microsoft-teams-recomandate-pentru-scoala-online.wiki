@@ -5,7 +5,9 @@
 *In practica, se foloseste doar canalul general, pentru gestionarea temelor ( cand exista recomandari despre canalul general sa fie ''read only'', doar cu anunturi si sa existe canale specializate dedicate - geometrie, algebra etc). 
 =Managementul temelor in canalul general=
 ==Practica des intalnita, dar ineficienta si neintuitiva==
+*Profesorii posteaza tema pe canalul general, '''fara a atasa fisiere la postare''',  facand referire la un fisier pe care il posteaza separat in sectiunea de fisiere.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-recomandare-gresita-cautare-in-fisiere.jpg]]
+**Elevului ii va fi greu sa faca aceasta legatura, mai ales din cauza inflatiei din sectiunea fisiere, unde apare toate raspunsurile elevilor, combinate la acelasi nivel cu temele profesorilor
 ==Regasirea dificila a temelor profesorului, din cauza "inflatiei" de raspunsuri ale elevilor, postate la acelasi nivel de organizare== 
 *Pe canal, este dificil de regasit tema profesorului, ascunsa printre 30 de raspunsuri, ale fiecarui elev
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-teme-profesor-elevi.jpg]]
