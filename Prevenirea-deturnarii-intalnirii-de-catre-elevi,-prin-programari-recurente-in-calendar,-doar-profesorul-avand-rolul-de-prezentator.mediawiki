@@ -10,6 +10,7 @@
 **prin retrogradarea de la rolul de prezentator la participant ( avand ca efect blocarea prezentarii)
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-transforma-profesorul-in-participant.jpg]]
 **mergand pana la eliminarea profesorului din intalnire!
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-elimina-profesorul.jpg]]
 *Lucrurile stau chiar mai prost, in '''intalnirile in care profesorul nu este organizator''', deoarece a fi organizator este o garantie ca nu poti fi eliminat de catre elevi din intalnire! Deci, niciodata nu recomandam ca un profesor sa se alature unui intalniri organizate de un elev.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-profesor-nu-trebuie-sa-se-alature-la-intalnire-organizata-de-elev.jpg]]
 *Daca nu este activata restrictia [[Permisiuni-elevi#Dezactivarea_permisiunii_de_inregistrare_a_intalnirii]], chiar si un elev , de exemplu Demo Elev1, care nu este organizator, ar putea inregistrarea intalnirea
