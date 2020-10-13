@@ -7,4 +7,5 @@
 ==Regasirea dificila a temelor profesorului, din cauza "inflatiei" de raspunsuri ale elevilor, postate la acelasi nivel de organizare== 
 *Pe canal, este dificil de regasit tema profesorului, ascunsa printre 30 de raspunsuri, ale fiecarui elev
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-teme-profesor-elevi.jpg]]
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-teme-elevi.jpg]]
 *In sectiunea fisiere, este cu atat mai dificil
