@@ -4,3 +4,4 @@
 *Fluxul temelor in Microsoft teams este reglementat special https://support.microsoft.com/ro-ro/office/cum-s%C4%83-crea%C8%9Bi-o-tem%C4%83-pentru-acas%C4%83-%C3%AEn-microsoft-teams-23c128d0-ec34-4691-9511-661fba8599be
 *In practica, se foloseste doar canalul general, pentru gestionarea temelor ( cand exista recomandari despre canalul general sa fie ''read only'', doar cu anunturi si sa existe canale specializate dedicate - geometrie, algebra etc). 
 =Managementul temelor in canalul general=
+==Regasirea dificila a temelor profesorului, din cauza "inflatiei" de raspunsuri ale elevilor, la acelasi nivel outline== 
