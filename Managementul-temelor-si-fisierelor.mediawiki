@@ -6,6 +6,7 @@
 =Managementul temelor in canalul general=
 ==Postarea temei in canalul general - varianta recomandata==
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-conversatie-noua.jpg]]
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-conversatie-noua-trimitere-tema.jpg]]
 ==Practica des intalnita, dar ineficienta si neintuitiva==
 *Profesorii posteaza tema pe canalul general, '''fara a atasa fisiere la postare''',  facand referire la un fisier pe care il posteaza separat in sectiunea de fisiere.
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-tema-recomandare-gresita-cautare-in-fisiere.jpg]]
