@@ -2,8 +2,9 @@
 *Elevii isi opresc unul altuia microfonul (de obicei, chiar in momentul in care profesorul ii desemneaza sa raspunda) sau chiar isi elimina colegul din intalnire.
 **Se ajunge la un joc de-a soarecele si pisica ''anonima'', care implica clickuri multe ( mute/unmute/mute/unmute...) sau ( kick/rejoin/kick/rejoin...)
 *Daca profesorul utilizeaza o tabla virtuala in Teams, intervin elevi ''anonimi'', care transforma tabla intr-o opera dadaista
-*La adapostul anonimatului, au capatat tot mai mult curaj: au inceput sa compromita si pe profesori prin: 
-**oprirea microfonului
+*La adapostul anonimatului, elevii au capatat tot mai mult curaj,  incepand sa compromita si pe profesori prin: 
+**oprirea microfonului, chiar daca profesorul este organizator
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-mute-profesor-matematica-organizator.jpg]]
 **prin retrogradarea de la rolul de prezentator la participant ( avand ca efect blocarea prezentarii)
 [[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-transforma-profesorul-in-participant.jpg]]
 **mergand pana la eliminarea profesorului din intalnire!
