@@ -1,5 +1,6 @@
 =Prezentarea problemei=
-*Elevii isi opresc unul altuia microfonul (de obicei, chiar in momentul in care profesorul ii desemneaza sa raspunda) sau chiar isi elimina colegul din intalnire.
+*Elevii isi opresc unul altuia microfonul (de obicei, chiar in momentul in care profesorul ii desemneaza sa raspunda) sau chiar isi elimina colegul din intalnire. ( Ex: Elev2 deturneaza Elev1)
+[[https://github.com/alexandru-iulian-constantinescu/setari-microsoft-teams-recomandate-pentru-scoala-online/blob/master/printscreen/teams-deturnare-intalnire-elev2-mute-eliminare-sau-participant-elev1.jpg]]
 **Se ajunge la un joc de-a soarecele si pisica ''anonima'', care implica clickuri multe ( mute/unmute/mute/unmute...) sau ( kick/rejoin/kick/rejoin...)
 *Daca profesorul utilizeaza o tabla virtuala in Teams, intervin elevi ''anonimi'', care transforma tabla intr-o opera dadaista
 *La adapostul anonimatului, elevii au capatat tot mai mult curaj,  incepand sa compromita si pe profesori prin: 
